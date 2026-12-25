@@ -1,4 +1,5 @@
 import {parse,lookup} from "./dictionary.mjs";
+import {createTranslator} from "./translate-view.mjs";
 import {play,stop} from "./audio.mjs";
 
 const $=s=>document.querySelector(s);
@@ -19,6 +20,7 @@ function write(key,value) {
 const saved=new Set(read("saved",[]));
 const prefs={target:"hr",speed:"normal",voice:"auto",...read("prefs",{})};
 const source=()=>prefs.target==="hr"?"en":"hr";
+const translator=createTranslator({$,el,icon,button,speaker,stop,notify,names,readable,prefs,entries:()=>entries,speedSetting,row});
 function el(tag,className="",text="") {
   const node=document.createElement(tag);
   if(className) node.className=className;
@@ -73,7 +75,7 @@ function bookmark(item) {
   return b;
 }
 function speaker(item,lang) {
-  const label="Play "+readable[lang]+" · "+item[lang];
+  const label="Play "+readable[lang]+" · "+item[lang].slice(0,100);
   const b=button("speak",label,()=>{
     play(item,lang,prefs.speed==="slow",prefs.voice,b,playing=>{
       b.classList.toggle("playing",playing);
@@ -118,6 +120,18 @@ if(window.IntersectionObserver) {
 }
 function render(reset=true) {
   stop();
+  const typing=category==="translate";
+  $("#search-form").hidden=typing;
+  list.hidden=typing;
+  $("#next").hidden=typing;
+  if(typing) {
+    $("#count").textContent="";
+    empty.hidden=true;
+    translator.show();
+    if(reset) window.scrollTo(0,0);
+    return;
+  }
+  translator.hide();
   matches=lookup(entries,search.value,category,saved);
   displayed=0;
   list.replaceChildren();
@@ -130,7 +144,10 @@ function render(reset=true) {
     empty.replaceChildren(icon(noSaved?"bookmark":"search"),
       el("p","",noSaved?"Use the bookmark beside a phrase to save it here.":"No matching phrases."));
     if(category!=="all") empty.append(button("","Search all phrases",()=>setTopic("all")));
-    else if(search.value) empty.append(button("","Clear search",clearSearch));
+    else if(search.value) {
+      empty.append(button("","Translate this sentence",()=>openTranslation(search.value)));
+      empty.append(button("","Clear search",clearSearch));
+    }
   }
   if(reset) window.scrollTo(0,0);
 }
@@ -141,18 +158,39 @@ function topicButtons(container) {
       setTopic(t.id);
     });
     if(t.id==="saved") b.prepend(icon("bookmark"));
+    if(t.id==="translate") b.prepend(icon("translate"));
     b.dataset.topic=t.id;
     b.setAttribute("aria-pressed",String(category===t.id));
     return b;
   });
   container.replaceChildren(...buttons);
 }
+function openTranslation(text){
+  search.value="";
+  setTopic("translate");
+  translator.show(text);
+}
+function route() {
+  const requested=location.hash.slice(1);
+  const topic=topics.find(t=>t.id===requested)?.id??"all";
+  search.value="";
+  setTopic(topic);
+}
 function setTopic(id) {
+  if(id==="translate" && search.value.trim()) return openTranslation(search.value.trim());
   category=id;
+  const hash=id==="all"?"":"#"+id;
+  if(location.hash!==hash) history.replaceState(null,"",location.pathname+location.search+hash);
   for(const b of tabs.children) {
     const selected=b.dataset.topic===id;
     b.setAttribute("aria-pressed",String(selected));
-    if(selected) tabs.scrollLeft=b.offsetLeft-tabs.offsetLeft-(tabs.clientWidth-b.offsetWidth)/2;
+    if(selected) {
+      const start=b.offsetLeft-tabs.offsetLeft;
+      const end=start+b.offsetWidth;
+      if(end<=tabs.clientWidth-12) tabs.scrollLeft=0;
+      else if(start<tabs.scrollLeft+16||end>tabs.scrollLeft+tabs.clientWidth-18)
+        tabs.scrollLeft=start-(tabs.clientWidth-b.offsetWidth)/2;
+    }
   }
   render();
 }
@@ -211,6 +249,7 @@ function detail(item) {
     block.append(translation(item,lang),speaker(item,lang),copy);
     content.append(block);
   }
+  if(item.note)content.append(el("p","usage",item.note));
   content.append(speedSetting());
 }
 function info(title,paragraphs) {
@@ -229,11 +268,11 @@ function settings() {
   openSheet("Settings");
   const offline=el("div","setting"), message=el("span","inline");
   message.id="offline-status";
-  offline.append(el("span","","Offline files"),message);
+  offline.append(el("span","","Offline phrasebook"),message);
   const install=info("Add to home screen",[
     "iPhone or iPad · Open in Safari, tap Share, then Add to Home Screen.",
     "Android · Open in Chrome, tap the menu, then Install app or Add to Home screen.",
-    "Open the installed app online once. Check that Offline files says Ready before disconnecting."
+    "Open the installed app online once. Check that Offline phrasebook says Ready. For new sentences, download both directions under Translator."
   ]);
   if(installPrompt) install.append(button("","Install Bok",async()=>{
     await installPrompt.prompt(); installPrompt=null; sheet.close();
@@ -248,7 +287,12 @@ function settings() {
     entries.length+" entries · Search either language, with or without accents. Switch the two languages to change what the play button reads.",
     "Tap a phrase to enlarge it or play either side. Bookmarks and settings stay in this browser."
   ]);
-  content.append(speedSetting(),setting("Voice","voice",[["auto","Auto"],["offline","Offline"]]),offline,install,help,tips);
+  const how=info("Translating sentences",[
+    "The arrows swap English and Croatian. Type in the first language, then tap Translate. The first use downloads the files for that direction. Download both here before going offline.",
+    "Translation runs on your device. Typed sentences aren’t saved or sent to a translation service. For custom text, audio uses a local device voice or the built-in voice.",
+    "Whole phrasebook matches use the written translations. Other sentences use machine translation, which can miss details. Double-check anything important."
+  ]);
+  content.append(speedSetting(),setting("Voice","voice",[["auto","Auto"],["offline","Offline"]]),offline,translator.packs("settings"),install,how,help,tips);
   showOfflineStatus();
 }
 $("#preferences").onclick=settings;
@@ -272,7 +316,7 @@ sheet.addEventListener("touchend",event=>{
   swipe=null;
 },{passive:true});
 sheet.addEventListener("close",()=>{
-  stop(); note.hidden=true;
+  stop(); note.hidden=true; translator.sync();
   if(note.parentElement===sheet) document.body.append(note);
 });
 $("#home").onclick=()=>{search.value="";setTopic("all");};
@@ -282,6 +326,7 @@ $("#swap").onclick=()=>{
   prefs.target=source();
   write("prefs",prefs);
   showDirection();
+  if(category==="translate"){stop();translator.direction();return;}
   const threshold=$("#top").getBoundingClientRect().bottom;
   const old=[...list.children].findIndex(n=>n.getBoundingClientRect().bottom>threshold);
   const previous=displayed;
@@ -294,6 +339,10 @@ $("#clear").onclick=clearSearch;
 $("#search-form").onsubmit=e=>{ e.preventDefault();search.blur(); };
 document.addEventListener("keydown",e=>{
   if(sheet.open || e.ctrlKey || e.altKey || e.metaKey) return;
+  if(category==="translate") {
+    if(e.key==="Escape") {stop();$("#sentence").blur();}
+    return;
+  }
   if(e.key==="/" && document.activeElement!==search) { e.preventDefault(); search.focus();search.select(); }
   if(e.key==="Escape") {
     stop();
@@ -331,9 +380,12 @@ async function start() {
     }));
     const data=parse(phrases,guide);
     entries=data.entries;
-    topics=[{id:"all",en:"All"},{id:"saved",en:"Saved"},...data.topics];
+    const getTopic=id=>data.topics.find(topic=>topic.id===id);
+    topics=[{id:"all",en:"All"},{id:"translate",en:"Translate"},getTopic("banter"),
+      {id:"saved",en:"Saved"},getTopic("little"),...data.topics.filter(t=>!["banter","little"].includes(t.id))];
     topicButtons(tabs);
-    render();
+    route();
+    window.addEventListener("hashchange",route);
     offlineFiles();
   } catch {
     empty.hidden=false;

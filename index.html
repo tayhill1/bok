@@ -27,6 +27,8 @@
       <symbol id="i-stop" viewBox="0 0 24 24"><rect x="5.5" y="5.5" width="13" height="13" rx="2" fill="currentColor" stroke="none"/></symbol>
       <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 13 5 5L20 6"/></symbol>
       <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2.2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/></symbol>
+      <symbol id="i-translate" viewBox="0 0 24 24"><path d="M2 5h13M8 2v3m4.5 0C11 11 7.8 14.6 3 17m2-9c1 2.5 3 4.6 5.7 6M12 21l5-12 5 12m-8.7-3.4h7.4"/></symbol>
+      <symbol id="i-forward" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
       <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
       <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"/></symbol>
       <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3q0 2 2 2h12q2 0 2-2v-3"/></symbol>
@@ -56,6 +58,36 @@
     </div>
   </header>
   <main class="wrap">
+    <section id="translator" aria-label="Translator" hidden>
+      <div class="composition">
+        <div class="card-head">
+          <label id="type-label" for="sentence">English</label>
+          <button id="erase" class="round" type="button" aria-label="Clear sentence" hidden><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+        </div>
+        <textarea id="sentence" placeholder="Type a sentence…" rows="3" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="done" maxlength="1000"></textarea>
+        <div class="card-foot">
+          <span id="read-source"></span>
+          <span id="length" hidden></span>
+          <button id="run" type="button" disabled>Translate</button>
+        </div>
+      </div>
+      <div id="meanings" role="region" aria-label="Phrasebook matches" aria-live="polite" hidden></div>
+      <div id="result" hidden>
+        <div class="card-head">
+          <span class="out-heading"><span id="out-lang"></span><span id="out-kind"></span></span>
+          <button id="copy-result" class="round" type="button" aria-label="Copy translation"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg></button>
+        </div>
+        <p id="translated" aria-live="polite" dir="auto"></p>
+        <p id="translated-guide" class="sound" hidden></p>
+        <div class="card-foot">
+          <span id="read-result"></span>
+          <span id="translation-speed"></span>
+        </div>
+        <p id="word-note" class="usage" hidden></p>
+      </div>
+      <div id="mt-status" role="status" hidden></div>
+      <div id="mt-controls"></div>
+    </section>
     <div id="list" aria-label="Phrases"></div>
     <div id="empty" hidden></div>
     <div id="next" aria-hidden="true"></div>

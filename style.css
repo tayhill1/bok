@@ -195,3 +195,81 @@ details button { color:var(--acid); min-height:44px; font-weight:600; }
 @media (prefers-reduced-motion:reduce) {
   *,*::before,*::after { animation:none!important; transition:none!important; scroll-behavior:auto!important; }
 }
+
+/* Translation sits alongside the phrasebook and uses the same controls. */
+#topics button[data-topic="translate"] .icon, #choose-list [data-topic="translate"] .icon {
+  fill:none; stroke-width:2; width:18px; height:18px;
+}
+.usage { font-size:.96rem; line-height:1.48; color:var(--soft); padding:13px 15px; background:#242929; border-radius:13px; margin:7px 0 17px; }
+#translator { padding:18px 0 30px; }
+.composition,#result { background:var(--panel); padding:11px 17px 16px; border-radius:20px; }
+.composition { outline:1px solid #ffffff09; outline-offset:-1px; }
+.composition:focus-within { outline-color:#b1e47470; }
+.card-head,.card-foot { display:flex; justify-content:space-between; align-items:center; min-height:39px; gap:6px; }
+.card-head { color:var(--soft); font-size:.92rem; font-weight:570; letter-spacing:-.01em; }
+.card-head button { color:var(--soft); margin-right:-9px; width:40px; height:40px; }
+.card-head .icon { width:20px; height:20px; }
+.card-foot { min-height:46px; margin-top:13px; }
+#sentence,#translated { font:550 clamp(1.28rem,4.8vw,1.5rem)/1.32 DM,system-ui,sans-serif; color:var(--white); white-space:pre-wrap; overflow-wrap:anywhere; letter-spacing:-.025em; }
+#sentence { display:block; width:100%; resize:none; min-height:82px; max-height:220px; appearance:none; outline:none; border:none; border-radius:0; background:transparent; caret-color:var(--acid); padding:2px 0 0; }
+#sentence::placeholder { color:#90999b; opacity:1; font-weight:460; }
+#length { font-size:.76rem; color:var(--muted); font-variant-numeric:tabular-nums; }
+#read-result,#read-source { display:flex; flex:none; }
+#read-source .speak:not(.playing) { background:#2e3435; color:#e2e7e5; }
+#run { background:var(--acid); color:#131c0a; font-size:.95rem; letter-spacing:-.018em; font-weight:700; min-height:45px; border-radius:26px; padding:0 17px; gap:8px; flex-wrap:wrap; }
+#run .icon { width:18px; height:18px; stroke-width:2; }
+#run .pack-size { font-weight:620; font-size:.79rem; margin-left:-4px; white-space:nowrap; }
+#run:disabled { background:#333a38; color:#b7bfb8; cursor:default; }
+#run:focus-visible { outline-color:#142809; outline-offset:-4px; }
+#result { margin-top:11px; background:#1c231c; }
+#out-lang { color:var(--acid); }
+#translated { font-weight:640; font-size:clamp(1.42rem,5.3vw,1.65rem); user-select:text; }
+#translated-guide { margin-top:7px; font-size:.94rem; }
+#translation-speed .setting { min-height:0; padding:0; }
+#translation-speed .setting>span { display:none; }
+#translation-speed .segment { background:#101510; }
+#translation-speed [aria-pressed="true"] { background:#2e3c29; }
+#result .usage { background:#273029; margin:12px 0 0; }
+#mt-status { color:#f3cd99; font-size:.92rem; line-height:1.4; margin:15px 4px 2px; }
+.pack-control .transfer { display:flex; align-items:center; justify-content:space-between; gap:8px; font-size:.9rem; color:var(--soft); }
+.pack-control[data-location="panel"] { margin:10px 4px 0; }
+.pack-control[data-location="settings"] { padding:8px 0; border-top:1px solid #373c3e; }
+.pack-control[data-location="settings"] .transfer>span:first-child { font-size:1rem; font-weight:580; color:var(--white); }
+.pack-control button,.pack-control .installed { color:var(--acid); font-size:.88rem; font-weight:590; min-height:44px; display:inline-flex; align-items:center; gap:6px; }
+.pack-control .icon { height:17px; width:17px; stroke-width:2.1; }
+.pack-control .installed { color:var(--soft); font-weight:490; }
+.installed .icon { color:var(--acid); }
+.pack-control .remove-packs { color:var(--soft); font-weight:490; min-height:38px; }
+.unsupported { color:var(--soft); font-size:.9rem; }
+@media (max-width:420px) {
+  #topics { gap:18px; }
+  #topics button { font-size:.89rem; }
+  #topics button[data-topic="translate"] .icon { width:16px; height:16px; }
+}
+@media (max-width:359px) {
+  #topics { gap:15px; }
+  #topics button { font-size:.855rem; }
+  #topics button[data-topic="translate"] .icon { display:none; }
+  #run { font-size:.88rem; padding:0 12px; gap:5px; }
+  .composition,#result { padding-inline:13px; }
+  .pack-control .transfer { font-size:.84rem; }
+  .pack-control button { font-size:.83rem; }
+  #length { position:absolute; bottom:63px; right:10px; }
+  .composition { position:relative; }
+  .composition:has(#length:not([hidden])) .card-foot { margin-top:23px; }
+}
+@media (min-width:670px) {
+  #translator { padding-top:26px; }
+  .composition,#result { padding:15px 24px 21px; border-radius:22px; }
+  #result { margin-top:16px; }
+  #sentence { min-height:97px; }
+  #run { padding-inline:24px; min-height:48px; }
+  .card-head { margin-bottom:5px; }
+  #mt-controls { margin-top:13px; }
+}
+.out-heading { display:inline-flex; align-items:baseline; flex-wrap:wrap; gap:2px 10px; }
+#out-kind { color:#a4afa3; font-size:.78rem; font-weight:470; }
+@media (max-width:359px) {
+  .out-heading { column-gap:7px; }
+  #out-kind { font-size:.74rem; }
+}

@@ -1,7 +1,8 @@
 // Bump the release whenever a cached file changes.
-const release="bok-en-hr-v2";
+const release="bok-en-hr-v5";
 const files=[
   "./","./index.html","./style.css","./app.mjs","./audio.mjs","./dictionary.mjs",
+  "./translate.mjs","./translate-view.mjs","./travel-terms.mjs","./mt/files.mjs","./mt/translator-worker.js","./mt/bergamot-translator-worker.js",
   "./phrases.txt","./english.json","./manifest.webmanifest","./icon.svg","./icon-180.png",
   "./icon-192.png","./icon-512.png","./maskable.png","./fonts/latin.woff2",
   "./fonts/latin-ext.woff2","./voice/espeak-ng.mjs","./voice/espeak-ng.data"
@@ -18,6 +19,7 @@ self.addEventListener("activate",event=>event.waitUntil((async()=>{
 })()));
 self.addEventListener("fetch",event=>{
   if(event.request.method!=="GET"|| !event.request.url.startsWith(self.registration.scope)) return;
+  if(event.request.url.startsWith(new URL("./mt/packs/",self.registration.scope).href)) return;
   event.respondWith((async()=>{
     const cache=await caches.open(release);
     const hit=await cache.match(event.request,{ignoreSearch:true});

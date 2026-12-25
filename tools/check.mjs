@@ -2,7 +2,7 @@
 // node tools/check.mjs             checks the data and plays each entry to memory.
 import assert from "node:assert/strict";
 import { readFile,writeFile } from "node:fs/promises";
-import { parse,lookup,fold,spoken } from "../dictionary.mjs";
+import { parse,lookup,fold,spoken,exactEntry,phraseMatches } from "../dictionary.mjs";
 import init from "../voice/espeak-ng.mjs";
 
 const raw=await readFile("phrases.txt","utf8");
@@ -23,8 +23,31 @@ for(const e of entries) {
   sounds[e.id]=ipa;
 }
 assert.equal(new Set(topics.map(t=>t.id)).size,topics.length);
+assert.equal(entries.filter(e=>e.category==="banter").length,20);
+assert.equal(entries.filter(e=>e.category==="little").length,100);
+for(const row of entries.filter(e=>e.category==="banter")) {
+  assert.equal(exactEntry(entries,row.en.replaceAll("’","'"),"en")?.hr,row.hr,row.en);
+  assert.equal(exactEntry(entries,row.hr,"hr")?.en,row.en,row.hr);
+}
+for(const name of ["translate.mjs","translate-view.mjs","app.mjs","audio.mjs","sw.js"]) {
+  const {execFileSync}=await import("node:child_process");
+  execFileSync(process.execPath,["--check",name]);
+}
+assert.equal(exactEntry(entries,"Have you heard the legend of Darth Plaguis the Wise?","en")?.hr,"Jesi li čuo legendu o Darthu Plagueisu Mudrom?");
+assert.equal(exactEntry(entries,"u","hr"),null);
+assert.deepEqual(phraseMatches(entries,"U","hr").map(e=>e.en),["In","Into","To (a city)","At (a time)"]);
+assert.deepEqual(phraseMatches(entries,"from","en").map(e=>e.hr),["Iz","Od"]);
+assert.deepEqual(phraseMatches(entries,"I'm tired.","en").map(e=>e.hr),["Umoran sam.","Umorna sam."]);
+assert.deepEqual(phraseMatches(entries,"to","en").map(e=>e.hr),["Do","U"]);
+assert.deepEqual(phraseMatches(entries,"to the city","en"),[]);
+assert.equal(exactEntry(entries,"Where in the WORLD is the bathroom, I am literally about to poop myself","en")?.category,"banter");
+assert.equal(exactEntry(entries,"zracna luka","hr")?.en,"Airport");
+assert.equal(exactEntry(entries,"Hello, where is Zagreb?","en"),null);
+assert.equal(exactEntry(entries,"I'm so confused","en"),null);
+assert.equal(spoken({freeText:true,en:"This is (still) English."},"en"),"This is (still) English.");
+assert(lookup(entries,"with","little",new Set()).some(m=>m.id==="with"));
 for (const [term,expected] of Object.entries({
-  "hvala":"thank-you","gdje je zahod":"where-is-the-restroom",
+  "hvala":"thank-you","sup":"sup","majmune":"monkey","votka":"vodka","izmedu":"between","gdje je zahod":"where-is-the-restroom",
   "zracna luka":"airport","voz":"train","Wi-Fi":"whats-the-wifi-password",
   "2":"two","nonexistentphrase":"", "cetrdeset":"forty", "dovidjenja":"goodbye",
   "trebinje":"trebinje","hitnu pomoc":"call-an-ambulance",

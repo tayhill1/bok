@@ -5,11 +5,11 @@ const synth=window.speechSynthesis;
 const WebAudio=window.AudioContext||window.webkitAudioContext;
 try { synth?.getVoices(); } catch {}
 
-function deviceVoice(language) {
+function deviceVoice(language,localOnly) {
   try {
     const matches=synth.getVoices().filter(v=>{
       const lang=v.lang.toLowerCase().split(/[-_]/)[0];
-      return lang===language && (v.localService || navigator.onLine);
+      return lang===language && (v.localService || (!localOnly && navigator.onLine));
     });
     // Prefer a downloaded voice. Never substitute an English voice for Croatian.
     const rank=v=>(v.localService?2:0)+Number(v.lang.toLowerCase().replace("_","-")===(language==="hr"?"hr-hr":"en-us"));
@@ -100,7 +100,7 @@ export function play(item,lang,slow,mode,key,update,error) {
   const job=active={key,lang,text,slow,update,error};
   update(true);
   wakeAudio();
-  const voice=mode==="auto" && deviceVoice(lang);
+  const voice=mode==="auto" && deviceVoice(lang,item.freeText || item.localOnly);
   if(!voice || !window.SpeechSynthesisUtterance) return offline(job);
   try {
     const utterance=deviceUtterance=new SpeechSynthesisUtterance(text);
@@ -111,7 +111,7 @@ export function play(item,lang,slow,mode,key,update,error) {
     utterance.onstart=()=>{
       if(active!==job || !job.native) return;
       clearTimeout(job.timeout);
-      job.timeout=setTimeout(()=>{ if(active===job) stop(); },30000);
+      job.timeout=setTimeout(()=>{ if(active===job) stop(); },Math.max(30000,job.text.length*250));
     };
     utterance.onend=()=>{if(active===job && job.native) stop();};
     utterance.onerror=()=>{if(active===job && job.native) offline(job);};

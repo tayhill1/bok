@@ -232,12 +232,12 @@ Left|Lijevo|LYEH-voh|levo
 Right|Desno|DEH-snoh|direction
 Here|Ovdje|OHV-dyeh|ovde location
 There|Tamo|TAH-moh|location
-Near|Blizu|BLEE-zoo|close nearby
+Near|Blizu|BLEE-zoo|close nearby preposition|Blizu mora · Near the sea
 Far|Daleko|dah-LEH-koh|distance
 Across the street|Preko puta|PREH-koh POO-tah|opposite
-Behind|Iza|EE-zah|back
-In front of|Ispred|EES-prehd|before
-Next to|Pokraj|POH-kray|beside
+Behind|Iza|EE-zah|back preposition|Iza hotela · Behind the hotel
+In front of|Ispred|EES-prehd|before preposition|Ispred kuće · In front of the house
+Next to|Pokraj|POH-krye|beside preposition|Pokraj mene · Next to me
 Upstairs|Na katu|nah KAH-too|above
 Downstairs|Dolje|DOH-lyeh|below down
 Street|Ulica|OO-lee-tsah|road address
@@ -468,8 +468,8 @@ Year|Godina|GOH-dee-nah|date
 Early|Rano|RAH-noh|time
 Late|Kasno|KAHS-noh|time
 Later|Kasnije|KAHS-nee-yeh|time
-Before|Prije|PRYEH|earlier
-After|Poslije|POH-slyeh|later
+Before|Prije|PRYEH|earlier preposition|Prije ručka · Before lunch
+After|Poslije|POH-slyeh|later preposition|Poslije večere · After dinner
 Monday|Ponedjeljak|poh-NEH-dyeh-lyahk|mon pon
 Tuesday|Utorak|OO-toh-rahk|tue uto
 Wednesday|Srijeda|SRYEH-dah|wed sri
@@ -645,8 +645,8 @@ This|Ovo|OH-voh|here
 That|To|toh|there
 And|I|ee|plus
 Or|Ili|EE-lee|either
-With|Sa|sah|s
-Without|Bez|behz|no
+With|S / sa|s / sah|with s sa preposition|S prijateljem · With a friend. Sa mnom · With me.
+Without|Bez|behz|no preposition|Bez šećera · Without sugar
 Good|Dobro|DOH-broh|fine
 Bad|Loše|LOH-sheh|poor
 Big|Veliko|VEH-lee-koh|large
@@ -673,3 +673,125 @@ I’m thirsty. (female)|Žedna sam.|ZHEHD-nah sahm|drink water
 I’m tired. (male)|Umoran sam.|OO-moh-rahn sahm|sleep
 I’m tired. (female)|Umorna sam.|OO-mohr-nah sahm|sleep
 I love you.|Volim te.|VOH-leem teh|love
+@banter|Banter|Zafrkancija
+What’s up man!|Šta ima, stari!|shtah EE-mah STAH-ree|whats up man buddy dude bro friend što ima
+I’ve got a bad feeling about this|Imam loš predosjećaj u vezi s ovim.|EE-mahm lohsh prehd-OH-syeh-chye oo VEH-zee s OH-veem|i have a bad feeling hunch star wars
+I am not an American, I am British|Nisam Amerikanac, Britanac sam.|NEE-sahm ah-meh-REE-kah-nahts bree-TAH-nahts sahm|im not american im british britain uk|A woman would say “Nisam Amerikanka, Britanka sam.”
+I am so sorry|Stvarno mi je žao.|STVAHR-noh mee yeh ZHAH-oh|im so sorry very sorry apology apologies
+Winter is Coming|Zima dolazi.|ZEE-mah DOH-lah-zee|winter is coming game of thrones
+Sup|Di si?|dee see|wassup whats up di si hey|A casual greeting among friends.
+Yo you’re pretty cool|Ej, baš si fora!|ey bahsh see FOH-rah|yo you are pretty cool awesome
+Monkey|Majmune!|MYE-moo-neh|monkey majmun friend buddy slang|Teasing a close friend. This can sound insulting to anyone else.
+Where in the world is the bathroom, I am literally about to poop myself|Gdje je, pobogu, zahod? Doslovno ću se pokakati u gaće!|gdyeh yeh POH-boh-goo ZAH-hohd · DOH-slohv-noh choo seh poh-KAH-kah-tee oo GAH-cheh|bathroom poop toilet restroom wc urgent shitting myself
+Where is the best restaurant around here?|Gdje je najbolji restoran u blizini?|gdyeh yeh NYE-boh-lyee rehs-toh-RAHN oo blee-ZEE-nee|best restaurant nearby food dinner
+Where is the best bar around here?|Gdje je najbolji bar u blizini?|gdyeh yeh NYE-boh-lyee bahr oo blee-ZEE-nee|best bar nearby pub drinks
+I believe I have lost my will to live|Mislim da sam izgubio volju za životom.|MEES-leem dah sahm eez-GOO-bee-oh VOH-lyoo zah ZHEE-voh-tohm|lost my will to live sarcasm|A woman would say “izgubila” in place of “izgubio.”
+That was Sarcasm|To je bio sarkazam.|toh yeh BEE-oh sahr-KAH-zahm|sarcastic joking kidding
+Does my sarcasm translate properly?|Prenosi li se moj sarkazam dobro u prijevodu?|PREH-noh-see lee seh moy sahr-KAH-zahm DOH-broh oo PRYEH-voh-doo|sarcastic joke translation
+Vodka|Votka|VOHT-kah|vodka drink alcohol
+So, Minecraft server? Yes or no?|Znači, Minecraft server? Da ili ne?|ZNAH-chee MYNE-krahft SEHR-vehr · dah EE-lee neh|minecraft server gaming games yes no
+The end is near, we might as well party|Kraj je blizu, mogli bismo barem tulumariti!|krye yeh BLEE-zoo MOH-glee beez-moh BAH-rehm too-loo-MAH-ree-tee|party end is near celebrate
+Honestly, I couldn’t think of that many phrases to add to this, so my vocabulary with the fancy robot translator is pretty limited.|Iskreno, nisam se mogao sjetiti baš puno fraza koje bih ovdje dodao, pa mi je rječnik s ovim fensi robotom prevoditeljem prilično ograničen.|EES-kreh-noh NEE-sahm seh MOH-gah-oh SYEH-tee-tee bahsh POO-noh FRAH-zah KOH-yeh beeh OHV-dyeh DOH-dah-oh · pah mee yeh RYEHCH-neek s OH-veem FEHN-see ROH-boh-tohm preh-voh-DEE-teh-lyehm PREE-leech-noh oh-GRAH-nee-chehn|fancy robot limited vocabulary funny phrases translator|A woman would use “mogla” and “dodala.”
+Have you heard the legend of Darth Plagueis the Wise?|Jesi li čuo legendu o Darthu Plagueisu Mudrom?|YEH-see lee CHOO-oh leh-GEHN-doo oh DAHR-too PLEY-gee-soo MOO-drohm|darth plaguis star wars plagueis the wise legend tragedy|When asking a woman, say “Jesi li čula” instead.
+It is what it is|Što je, tu je.|shtoh yeh too yeh|it is what it is thats life tako je kako je
+@little|Little words|Male riječi
+In|U|oo|preposition inside in into|U hotelu · In the hotel
+On|Na|nah|preposition on top|Na stolu · On the table
+At (by someone or something)|Kod|kohd|preposition at place by|Kod prijatelja · At a friend’s place
+To (a destination)|Do|doh|preposition to up to as far as|Do stanice · To the station
+Into|U|oo|preposition into motion|U hotel · Into the hotel
+Onto|Na|nah|preposition onto movement|Na stol · Onto the table
+From (a place)|Iz|eez|preposition out of from inside|Iz Hrvatske · From Croatia
+From (a person or starting point)|Od|ohd|preposition of from|Od prijatelja · From a friend
+To (a city)|U|oo|preposition to city direction|Idemo u Split. · We’re going to Split.
+At (a time)|U|oo|preposition at time|U devet sati · At nine o’clock
+Over (above)|Nad|nahd|preposition above|Nad gradom · Above the city
+In (time from now)|Za|zah|preposition time|Za deset minuta · In ten minutes
+By (a deadline)|Do|doh|preposition deadline|Do sutra · By tomorrow
+For|Za|zah|preposition for purpose|Za vas · For you
+About (a topic)|O|oh|preposition about concerning|O putovanju · About the trip
+By (beside)|Uz|ooz|preposition beside along next to|Uz more · By the sea
+Under|Ispod|EES-pohd|preposition below underneath|Ispod stola · Under the table
+Above|Iznad|EEZ-nahd|preposition over|Iznad vrata · Above the door
+Between|Između|EEZ-meh-joo|preposition in between|Između dvije kuće · Between two houses
+Among|Među|MEH-joo|preposition among|Među prijateljima · Among friends
+Through|Kroz|krohz|preposition through|Kroz grad · Through the city
+Across|Preko|PREH-koh|preposition across over|Preko mosta · Across the bridge
+Around|Oko|OH-koh|preposition around about|Oko kuće · Around the house
+Toward|Prema|PREH-mah|preposition towards|Prema centru · Toward the center
+Past (going by)|Pokraj|POH-krye|preposition past by|Prođite pokraj banke. · Go past the bank.
+Along|Duž|doozh|preposition along|Duž obale · Along the coast
+Outside (of)|Izvan|EEZ-vahn|preposition outside|Izvan grada · Outside the city
+Inside (of)|Unutar|OO-noo-tahr|preposition within|Unutar zidina · Inside the walls
+Opposite|Nasuprot|NAH-soo-proht|preposition facing across from|Nasuprot hotelu · Opposite the hotel
+During|Tijekom|TYEH-kohm|preposition throughout|Tijekom leta · During the flight
+Until|Do|doh|preposition till up to|Do petka · Until Friday
+Since (a time)|Od|ohd|preposition since starting|Od jutros · Since this morning
+Because of|Zbog|zbohg|preposition due to|Zbog kiše · Because of the rain
+Except|Osim|OH-seem|preposition apart from|Osim nedjeljom · Except on Sundays
+Instead of|Umjesto|oo-MYEH-stoh|preposition rather than|Umjesto kave · Instead of coffee
+Against|Protiv|PROH-teev|preposition against|Protiv pravila · Against the rules
+Via|Preko|PREH-koh|preposition by way of|Preko Zagreba · Via Zagreb
+With me|Sa mnom|sah mnohm|with myself preposition
+With you (informal)|S tobom|s TOH-bohm|with you preposition
+With you (formal or plural)|S vama|s VAH-mah|with you preposition
+For me|Za mene|zah MEH-neh|preposition for myself
+For you (informal)|Za tebe|zah TEH-beh|preposition for you
+For you (formal or plural)|Za vas|zah vahs|preposition for you
+For us|Za nas|zah nahs|preposition for us
+But|Ali|AH-lee|conjunction
+Because|Jer|yehr|conjunction reason
+If|Ako|AH-koh|conjunction condition
+So (therefore)|Zato|ZAH-toh|therefore thus so
+Then|Onda|OHN-dah|afterwards
+While|Dok|dohk|as long as
+Also|Također|tah-KOH-jehr|too as well
+Only|Samo|SAH-moh|just
+Already|Već|vehch|time
+Still|Još uvijek|yohsh OO-vyehk|yet
+Not yet|Još ne|yohsh neh|time
+Again|Opet|OH-peht|once more
+Very|Vrlo|VR-loh|really
+Really?|Stvarno?|STVAHR-noh|seriously
+Almost|Gotovo|GOH-toh-voh|nearly
+Always|Uvijek|OO-vyehk|every time
+Never|Nikad|NEE-kahd|nikada
+Sometimes|Ponekad|POH-neh-kahd|occasionally
+Usually|Obično|oh-BEECH-noh|normally
+Something|Nešto|NEH-shtoh|anything
+Nothing|Ništa|NEESH-tah|nothing
+Someone|Netko|NEHT-koh|somebody neko
+Nobody|Nitko|NEET-koh|no one niko
+Everything|Sve|sveh|all
+Everyone|Svi|svee|everybody
+Each|Svaki|SVAH-kee|each every
+Together|Zajedno|ZAH-yehd-noh|together
+Separately|Odvojeno|ohd-VOH-yeh-noh|separate
+This one (masculine)|Ovaj|OH-vye|this pronoun|Ovaj stol · This table
+This one (feminine)|Ova|OH-vah|this pronoun|Ova soba · This room
+My (masculine)|Moj|moy|my mine|Moj let · My flight
+My (feminine)|Moja|MOH-yah|my mine|Moja karta · My ticket
+He|On|ohn|pronoun
+She|Ona|OH-nah|pronoun
+I am|Ja sam|yah sahm|im to be
+You are (informal)|Ti si|tee see|youre to be
+You are (formal or plural)|Vi ste|vee steh|youre to be
+We are|Mi smo|mee smoh|were to be
+I have|Imam|EE-mahm|ive got
+I don’t have|Nemam|NEH-mahm|i do not have
+I need|Trebam|TREH-bahm|need
+We need|Trebamo|TREH-bah-moh|need
+I want|Želim|ZHEH-leem|want wish
+I can|Mogu|MOH-goo|can
+I can’t|Ne mogu|neh MOH-goo|cant cannot i can not
+Can I …?|Mogu li …?|MOH-goo lee|may i could i
+Can we …?|Možemo li …?|MOH-zheh-moh lee|may we could we
+Do you have …?|Imate li …?|EE-mah-teh lee|do you have formal
+Is there …?|Ima li …?|EE-mah lee|there is
+Where is …?|Gdje je …?|gdyeh yeh|where is wheres gde je
+I think|Mislim|MEES-leem|i believe
+I like|Sviđa mi se|SVEE-jah mee seh|like
+I don’t like|Ne sviđa mi se|neh SVEE-jah mee seh|i do not like
+I would like (male)|Htio bih|HTEE-oh beeh|id like
+I would like (female)|Htjela bih|HTYEH-lah beeh|id like
+I’m looking for|Tražim|TRAH-zheem|i am looking for find
