@@ -108,12 +108,22 @@ export function play(item,lang,slow,mode,key,update,error) {
     utterance.voice=voice;
     utterance.lang=voice.lang;
     utterance.rate=slow ? 0.65 : 0.9;
+    let startedAt=performance.now();
     utterance.onstart=()=>{
       if(active!==job || !job.native) return;
+      startedAt=performance.now();
       clearTimeout(job.timeout);
       job.timeout=setTimeout(()=>{ if(active===job) stop(); },Math.max(30000,job.text.length*250));
     };
-    utterance.onend=()=>{if(active===job && job.native) stop();};
+    utterance.onend=()=>{
+      if(active!==job || !job.native) return;
+      // Some installed voices signal success immediately without producing audio.
+      // Allow very fast speech but recover if even that is implausible.
+      const letters=text.replace(/[^\p{L}\p{N}]/gu,"").length;
+      const minimumMs=Math.min(2500,Math.max(95,letters*18));
+      if(performance.now()-startedAt<minimumMs) offline(job);
+      else stop();
+    };
     utterance.onerror=()=>{if(active===job && job.native) offline(job);};
     job.timeout=setTimeout(()=>offline(job),2600);
     synth.speak(utterance);

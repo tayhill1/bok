@@ -66,8 +66,7 @@ export function createTranslator({$,el,icon,button,speaker,stop,notify,names,rea
     const active=Boolean(job);
     const needs=ready && !exact && !alternatives.length && !active && size && mt.supported;
     run.disabled=active || !text || !ready || (!mt.supported && !exact && !alternatives.length);
-    if(active) run.replaceChildren(progressText||"Preparing…");
-    else if(needs) run.replaceChildren("Translate",icon("download"),el("span","pack-size",mt.mb(size)));
+    if(needs) run.replaceChildren("Translate",icon("download"),el("span","pack-size",mt.mb(size)));
     else run.replaceChildren("Translate",icon("forward"));
     run.title=needs?"Download this language once and translate on this device":"Translate on this device";
     $("#erase").hidden=!field.value;

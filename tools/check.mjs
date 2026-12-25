@@ -1,6 +1,7 @@
 // node tools/check.mjs --generate  updates the US English IPA file after edits.
 // node tools/check.mjs             checks the data and plays each entry to memory.
 import assert from "node:assert/strict";
+import {execFileSync} from "node:child_process";
 import { readFile,writeFile } from "node:fs/promises";
 import { parse,lookup,fold,spoken,exactEntry,phraseMatches } from "../dictionary.mjs";
 import init from "../voice/espeak-ng.mjs";
@@ -30,7 +31,6 @@ for(const row of entries.filter(e=>e.category==="banter")) {
   assert.equal(exactEntry(entries,row.hr,"hr")?.en,row.en,row.hr);
 }
 for(const name of ["translate.mjs","translate-view.mjs","app.mjs","audio.mjs","sw.js"]) {
-  const {execFileSync}=await import("node:child_process");
   execFileSync(process.execPath,["--check",name]);
 }
 assert.equal(exactEntry(entries,"Have you heard the legend of Darth Plaguis the Wise?","en")?.hr,"Jesi li čuo legendu o Darthu Plagueisu Mudrom?");
@@ -83,3 +83,47 @@ for (const lang of ["hr","en"]) {
   }
 }
 console.log(entries.length,"entries,",topics.length,"topics,",total,"audible renders. Search checks passed.");
+
+
+// Exercise a device voice that emits an immediate end event. The offline engine
+// must take over, and explicitly stopping must never start a second voice.
+let native,finish;
+const delivered=new Promise(resolve=>{finish=resolve;});
+class AudioSink {
+  state="running";
+  sampleRate=22050;
+  createBuffer(_,count) {
+    const samples=new Float32Array(count);
+    return {samples,getChannelData:()=>samples};
+  }
+  createBufferSource() {
+    return {connect(){},stop(){},start(){
+      if(this.buffer.samples.length>1)finish(this.buffer.samples);
+    }};
+  }
+}
+globalThis.document={addEventListener(){}};
+globalThis.SpeechSynthesisUtterance=class {};
+globalThis.window={AudioContext:AudioSink,SpeechSynthesisUtterance,
+  speechSynthesis:{getVoices:()=>[{lang:"en-US",localService:true}],
+    speak(u){native=u;u.onstart();},cancel(){}}};
+const {play,stop}=await import("../audio.mjs");
+const events=[];
+const fire=()=>play({freeText:true,en:"How do I get to the station?"},"en",false,"auto",{},
+  on=>events.push(on),()=>assert.fail("Failed to play audio"));
+fire();
+stop();
+native.onend();
+assert.deepEqual(events,[true,false]);
+fire();
+native.onend();
+// Restore the Node environment before the dynamic import loads the voice data.
+delete globalThis.window;
+delete globalThis.document;
+delete globalThis.SpeechSynthesisUtterance;
+const samples=await delivered;
+assert(samples.some(s=>Math.abs(s)>.02));
+assert.deepEqual(events,[true,false,true]);
+stop();
+assert.deepEqual(events,[true,false,true,false]);
+console.log("Silent device voice recovery and playback cancellation passed.");
