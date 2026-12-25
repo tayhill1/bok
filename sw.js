@@ -1,5 +1,5 @@
 // Bump the release whenever a cached file changes.
-const release="bok-en-hr-v1";
+const release="bok-en-hr-v2";
 const files=[
   "./","./index.html","./style.css","./app.mjs","./audio.mjs","./dictionary.mjs",
   "./phrases.txt","./english.json","./manifest.webmanifest","./icon.svg","./icon-180.png",

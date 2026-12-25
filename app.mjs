@@ -156,6 +156,7 @@ function setTopic(id) {
   }
   render();
 }
+tabs.addEventListener("scroll",()=>tabs.classList.toggle("scrolled",tabs.scrollLeft>5),{passive:true});
 function clearSearch() {
   search.value="";
   render();
@@ -259,6 +260,17 @@ $("#choose").onclick=()=>{
 };
 $("#close").onclick=()=>sheet.close();
 sheet.addEventListener("click",e=>{if(e.target===sheet)sheet.close();});
+let swipe;
+sheet.addEventListener("touchstart",event=>{
+  const p=event.touches[0];
+  swipe=(event.touches.length===1 && !sheet.scrollTop && p.clientY-sheet.getBoundingClientRect().top<75)?p:null;
+},{passive:true});
+sheet.addEventListener("touchend",event=>{
+  if(!swipe) return;
+  const p=event.changedTouches[0];
+  if(p.clientY-swipe.clientY>65 && Math.abs(p.clientX-swipe.clientX)<55) sheet.close();
+  swipe=null;
+},{passive:true});
 sheet.addEventListener("close",()=>{
   stop(); note.hidden=true;
   if(note.parentElement===sheet) document.body.append(note);
@@ -270,11 +282,12 @@ $("#swap").onclick=()=>{
   prefs.target=source();
   write("prefs",prefs);
   showDirection();
-  const old=[...list.children].findIndex(n=>n.getBoundingClientRect().bottom>$("#top").offsetHeight);
+  const threshold=$("#top").getBoundingClientRect().bottom;
+  const old=[...list.children].findIndex(n=>n.getBoundingClientRect().bottom>threshold);
   const previous=displayed;
   render(false);
   while(displayed<previous && displayed<matches.length) more();
-  if(old>0 && list.children[old]) window.scrollBy(0,list.children[old].getBoundingClientRect().top-$("#top").offsetHeight);
+  if(old>0 && list.children[old]) window.scrollBy(0,list.children[old].getBoundingClientRect().top-$("#top").getBoundingClientRect().bottom);
 };
 search.addEventListener("input",()=>render());
 $("#clear").onclick=clearSearch;

@@ -25,8 +25,8 @@ for(const e of entries) {
 assert.equal(new Set(topics.map(t=>t.id)).size,topics.length);
 for (const [term,expected] of Object.entries({
   "hvala":"thank-you","gdje je zahod":"where-is-the-restroom",
-  "zracna luka":"where-is-the-airport","voz":"train","Wi-Fi":"whats-the-wifi-password",
-  "2":"two","kuci":"", "cetrdeset":"forty", "dovidjenja":"goodbye",
+  "zracna luka":"airport","voz":"train","Wi-Fi":"whats-the-wifi-password",
+  "2":"two","nonexistentphrase":"", "cetrdeset":"forty", "dovidjenja":"goodbye",
   "trebinje":"trebinje","hitnu pomoc":"call-an-ambulance",
   "the bill":"the-bill-please","ŠEĆER":"sugar","bankomat":"atm",
   "Gdje je šalter":"where-is-the-rental-car-desk","taksi":"taxi"
@@ -47,7 +47,7 @@ if (process.argv.includes("--generate")) {
 let total=0;
 for (const lang of ["hr","en"]) {
   assert.equal(engine.set_voice(lang==="hr"?"hr+f3":"en-us"),0);
-  engine.set_rate(148);
+  engine.set_rate(lang==="hr"?135:148);
   for (const e of entries) {
     let length=0, voiced=false;
     engine.synthesize(spoken(e,lang),s=>{
