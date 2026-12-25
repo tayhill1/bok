@@ -1,0 +1,629 @@
+@basics|Basics|Osnove
+Hello!|Bok!|bohk|hi hey zdravo ćao
+Good day!|Dobar dan!|DOH-bahr dahn|good afternoon hello
+Thank you!|Hvala!|HVAH-lah|thanks
+Please.|Molim vas.|MOH-leem vahs|kindly
+Excuse me.|Oprostite.|oh-PROH-stee-teh|sorry pardon me
+Do you speak English?|Govorite li engleski?|goh-VOH-ree-teh lee ehn-GLEH-skee|english speaker
+Yes.|Da.|dah|yeah
+No.|Ne.|neh|nope
+Good morning!|Dobro jutro!|DOH-broh YOO-troh|morning greeting
+Good evening!|Dobra večer!|DOH-brah VEH-chehr|evening greeting
+Good night!|Laku noć!|LAH-koo nohch|sleep
+Goodbye!|Doviđenja!|doh-vee-JEH-nyah|bye
+See you later!|Vidimo se poslije!|VEE-dee-moh seh POH-slyeh|see you soon bye
+Thank you very much.|Hvala lijepa.|HVAH-lah LYEH-pah|many thanks puno hvala
+You’re welcome.|Nema na čemu.|NEH-mah nah CHEH-moo|you are welcome
+No, thank you.|Ne, hvala.|neh HVAH-lah|no thanks
+I’m sorry.|Žao mi je.|ZHAH-oh mee yeh|apologies sorry
+That’s okay.|U redu je.|oo REH-doo yeh|fine all right ok
+No problem.|Nema problema.|NEH-mah proh-BLEH-mah|it is fine
+How are you?|Kako ste?|KAH-koh steh|how are you doing
+I’m fine, thanks.|Dobro sam, hvala.|DOH-broh sahm HVAH-lah|well
+And you?|A vi?|ah vee|yourself
+Nice to meet you.|Drago mi je.|DRAH-goh mee yeh|pleased to meet
+Welcome!|Dobro došli!|DOH-broh DOH-shlee|greeting
+What’s your name?|Kako se zovete?|KAH-koh seh ZOH-veh-teh|your name
+My name is …|Zovem se …|ZOH-vehm seh|introduce myself
+I’m from the United States.|Iz Sjedinjenih Američkih Država sam.|eez syeh-DEE-nyeh-neeh ah-MEH-reech-keeh DR-zhah-vah sahm|america usa where from
+I don’t speak Croatian.|Ne govorim hrvatski.|neh GOH-voh-reem HR-vaht-skee|language
+I speak a little Croatian.|Govorim malo hrvatski.|GOH-voh-reem MAH-loh HR-vaht-skee|language
+I don’t understand.|Ne razumijem.|neh rah-ZOO-mee-yehm|confused
+I understand.|Razumijem.|rah-ZOO-mee-yehm|understood
+I don’t know.|Ne znam.|neh znahm|unsure
+Could you repeat that?|Možete li ponoviti?|MOH-zheh-teh lee poh-NOH-vee-tee|again say
+More slowly, please.|Sporije, molim.|SPOH-ree-yeh MOH-leem|slow down speak
+Could you write that down?|Možete li to napisati?|MOH-zheh-teh lee toh nah-PEE-sah-tee|write spell
+What does this mean?|Što ovo znači?|shtoh OH-voh ZNAH-chee|translate translation meaning šta
+How do you say this in Croatian?|Kako se ovo kaže na hrvatskom?|KAH-koh seh OH-voh KAH-zheh nah HR-vaht-skohm|translate language
+One moment, please.|Samo trenutak, molim.|SAH-moh treh-NOO-tahk MOH-leem|wait second
+Of course.|Naravno.|NAH-rahv-noh|certainly sure
+Maybe.|Možda.|MOHZH-dah|perhaps
+Have a nice day!|Ugodan dan!|OO-goh-dahn dahn|bye
+Have a good trip!|Sretan put!|SREH-tahn poot|safe travels
+Merry Christmas!|Sretan Božić!|SREH-tahn BOH-zheech|holiday
+Happy New Year!|Sretna Nova godina!|SREHT-nah NOH-vah GOH-dee-nah|holiday
+Cheers!|Živjeli!|ZHEEV-yeh-lee|toast
+Happy birthday!|Sretan rođendan!|SREH-tahn ROH-jehn-dahn|celebrate
+@airport|Airport|Zračna luka
+Where is the airport?|Gdje je zračna luka?|gdyeh yeh ZRAHCH-nah LOO-kah|aerodrom airport
+Where is the shuttle to the hotel?|Gdje je prijevoz do hotela?|gdyeh yeh PRYEH-vohz doh hoh-TEH-lah|airport pickup van transfer bus
+Where should we meet the driver?|Gdje se trebamo naći s vozačem?|gdyeh seh TREH-bah-moh NAH-chee s voh-ZAH-chem|shuttle meeting point pickup
+We’ve just landed.|Upravo smo sletjeli.|OO-prah-voh smoh SLEH-tyeh-lee|we arrived flight arrival
+We’re waiting outside arrivals.|Čekamo ispred dolazaka.|CHEH-kah-moh EES-prehd doh-LAH-zah-kah|meeting point pickup driver
+Our flight is delayed.|Naš let kasni.|nahsh leht KAHS-nee|late delay
+We missed our connection.|Propustili smo sljedeći let.|proh-POO-stee-lee smoh SLYEH-deh-chee leht|connecting plane transfer missed flight
+Where do we check in?|Gdje se prijavljujemo za let?|gdyeh seh pree-YAHV-lyoo-yeh-moh zah leht|counter checkin check-in
+Where is the bag drop?|Gdje se predaje prtljaga?|gdyeh seh PREH-dah-yeh PRT-lyah-gah|checked luggage bags check in
+Do we need to recheck our bags?|Moramo li ponovno predati prtljagu?|MOH-rah-moh lee poh-NOHV-noh PREH-dah-tee PRT-lyah-goo|baggage luggage separate ticket check again
+We have separate tickets.|Imamo odvojene karte.|EE-mah-moh ohd-VOH-yeh-neh KAHR-teh|booking connection flight
+There’s a mistake in the name.|U imenu je pogreška.|oo EE-meh-noo yeh poh-GREHSH-kah|typo wrong spelling name change ticket
+Which gate is it?|Koji je izlaz za ukrcaj?|KOH-yee yeh EEZ-lahz zah OO-kr-tsye|boarding gate
+When does boarding start?|Kada počinje ukrcaj?|KAH-dah POH-chee-nyeh OO-kr-tsye|board flight time
+Has the gate changed?|Je li se promijenio izlaz?|yeh lee seh proh-MYEH-nee-oh EEZ-lahz|flight change
+Where is passport control?|Gdje je granična kontrola?|gdyeh yeh GRAH-neech-nah kohn-TROH-lah|border immigration
+Where is security?|Gdje je sigurnosna kontrola?|gdyeh yeh see-GOOR-nohs-nah kohn-TROH-lah|screening
+Where is baggage claim?|Gdje se preuzima prtljaga?|gdyeh seh preh-OO-zee-mah PRT-lyah-gah|luggage bags carousel collect
+My suitcase didn’t arrive.|Moj kovčeg nije stigao.|moy KOHV-chehg NEE-yeh STEE-gah-oh|lost baggage missing bag luggage
+My bag is damaged.|Torba mi je oštećena.|TOHR-bah mee yeh oh-SHTEH-cheh-nah|broken luggage baggage
+Where can I report lost baggage?|Gdje mogu prijaviti izgubljenu prtljagu?|gdyeh MOH-goo pree-YAH-vee-tee eez-GOO-blyeh-noo PRT-lyah-goo|lost and found suitcase
+Could we sit together?|Možemo li sjediti zajedno?|MOH-zheh-moh lee SYEH-dee-tee ZAH-yehd-noh|seat family
+I need a wheelchair.|Trebam invalidska kolica.|TREH-bahm een-vah-LEED-skah KOH-lee-tsah|assistance accessible mobility
+Passport|Putovnica|POO-tohv-nee-tsah|pasoš document border
+Boarding pass|Ukrcajna propusnica|oo-KR-tsay-nah PROH-poos-nee-tsah|ticket
+Flight|Let|leht|plane
+Arrivals|Dolasci|doh-LAHS-tsee|arrival
+Departures|Odlasci|OHD-lahs-tsee|departure
+Carry-on bag|Ručna prtljaga|ROOCH-nah PRT-lyah-gah|hand luggage cabin bag
+Checked baggage|Predana prtljaga|PREH-dah-nah PRT-lyah-gah|luggage hold bag
+Canceled|Otkazano|oht-KAH-zah-noh|cancelled flight
+Delayed|Kasni|KAHS-nee|late
+On time|Na vrijeme|nah VRYEH-meh|punctual
+@hotel|Hotel|Smještaj
+We have a reservation.|Imamo rezervaciju.|EE-mah-moh reh-zehr-VAH-tsee-yoo|hotel booking check-in
+We have two reservations.|Imamo dvije rezervacije.|EE-mah-moh dvyeh reh-zehr-VAH-tsee-yeh|booking hotel
+Here’s our confirmation.|Ovo je naša potvrda rezervacije.|OH-voh yeh NAH-shah POHT-vr-dah reh-zehr-VAH-tsee-yeh|booking number hotel
+Is the room ready?|Je li soba spremna?|yeh lee SOH-bah SPREHM-nah|early check in
+Can we check in now?|Možemo li se sada prijaviti?|MOH-zheh-moh lee seh SAH-dah pree-YAH-vee-tee|hotel check-in arrival
+What time is checkout?|Do kada se moramo odjaviti?|doh KAH-dah seh MOH-rah-moh ohd-YAH-vee-tee|check-out check out leave
+Can we check out early?|Možemo li se ranije odjaviti?|MOH-zheh-moh lee seh RAH-nee-yeh ohd-YAH-vee-tee|early checkout check-out
+Can we pay tonight?|Možemo li platiti večeras?|MOH-zheh-moh lee PLAH-tee-tee VEH-cheh-rahs|early checkout settle bill
+Can we leave our bags here?|Možemo li ovdje ostaviti prtljagu?|MOH-zheh-moh lee OHV-dyeh oh-STAH-vee-tee PRT-lyah-goo|luggage baggage storage hold
+Do you offer an airport shuttle?|Nudite li prijevoz do zračne luke?|NOO-dee-teh lee PRYEH-vohz doh ZRAHCH-neh LOO-keh|airport transfer van bus
+We need a ride to the airport.|Trebamo prijevoz do zračne luke.|TREH-bah-moh PRYEH-vohz doh ZRAHCH-neh LOO-keh|airport shuttle taxi transfer
+Can you pick us up at the airport?|Možete li nas dočekati u zračnoj luci?|MOH-zheh-teh lee nahs doh-CHEH-kah-tee oo ZRAHCH-noy LOO-tsee|flight airport pickup shuttle
+When is the first shuttle?|Kada kreće prvi hotelski prijevoz?|KAH-dah KREH-cheh PR-vee hoh-TEHL-skee PRYEH-vohz|earliest airport shuttle
+Is the price per person or per ride?|Je li cijena po osobi ili po vožnji?|yeh lee TSYEH-nah poh OH-soh-bee EE-lee poh VOZH-nyee|shuttle fare cost
+Where do we pick up the keys?|Gdje preuzimamo ključeve?|gdyeh preh-oo-ZEE-mah-moh KLYOO-cheh-veh|check in host rental
+Can we add another guest?|Možemo li dodati još jednog gosta?|MOH-zheh-moh lee DOH-dah-tee yohsh YEHD-nohg GOH-stah|extra person visitor host
+Is breakfast included?|Je li doručak uključen u cijenu?|yeh lee DOH-roo-chahk oo-KLYOO-chehn oo TSYEH-noo|meal
+Is there parking nearby?|Ima li parkiralište u blizini?|EE-mah lee pahr-kee-RAH-leesh-teh oo blee-ZEE-nee|car park
+The key doesn’t work.|Ključ ne radi.|klyooch neh RAH-dee|locked door key card
+The heating isn’t working.|Grijanje ne radi.|GREE-yah-nyeh neh RAH-dee|cold room heat
+There’s no hot water.|Nema tople vode.|NEH-mah TOH-pleh VOH-deh|shower bathroom
+Could we have more towels?|Možemo li dobiti još ručnika?|MOH-zheh-moh lee DOH-bee-tee yohsh ROOCH-nee-kah|towel
+Another blanket, please.|Još jednu deku, molim.|yohsh YEHD-noo DEH-koo MOH-leem|extra blanket cold bedding
+Room|Soba|SOH-bah|hotel
+Apartment|Apartman|ah-PAHRT-mahn|flat stay lodging
+Reception|Recepcija|reh-TSEHP-tsee-yah|front desk lobby
+Elevator|Dizalo|DEE-zah-loh|lift
+Ground floor|Prizemlje|PREE-zehm-lyeh|lobby
+First floor above ground|Prvi kat|PR-vee kaht|second floor upstairs
+Stairs|Stube|STOO-beh|stepenice steps
+Bathroom|Kupaonica|koo-pah-OH-nee-tsah|shower bath
+@food|Food & drink|Hrana i piće
+A table for two, please.|Stol za dvoje, molim.|stohl zah DVOH-yeh MOH-leem|restaurant seating
+A table for five, please.|Stol za pet osoba, molim.|stohl zah peht OH-soh-bah MOH-leem|restaurant seating
+Do you have a free table?|Imate li slobodan stol?|EE-mah-teh lee sloh-BOH-dahn stohl|restaurant available
+Can we sit inside?|Možemo li sjesti unutra?|MOH-zheh-moh lee SYEH-stee oo-NOO-trah|restaurant seating
+The menu, please.|Jelovnik, molim.|YEH-lohv-neek MOH-leem|restaurant meni
+Do you have a menu in English?|Imate li jelovnik na engleskom?|EE-mah-teh lee YEH-lohv-neek nah ehn-GLEH-skohm|restaurant
+What do you recommend?|Što preporučujete?|shtoh preh-poh-ROO-choo-yeh-teh|special suggestion
+We’re ready to order.|Spremni smo naručiti.|SPREHM-nee smoh nah-ROO-chee-tee|restaurant waiter
+This one, please.|Ovo, molim.|OH-voh MOH-leem|order pointing
+One more, please.|Još jedno, molim.|yohsh YEHD-noh MOH-leem|another drink
+What’s in this dish?|Što je u ovom jelu?|shtoh yeh oo OH-vohm YEH-loo|ingredients
+Does this contain nuts?|Sadrži li ovo orašaste plodove?|SAH-dr-zhee lee OH-voh oh-RAH-shah-steh PLOH-doh-veh|allergy tree nuts
+I have a peanut allergy.|Imam alergiju na kikiriki.|EE-mahm ah-LEHR-gee-yoo nah kee-kee-REE-kee|allergic peanuts
+I can’t eat gluten.|Ne smijem jesti gluten.|neh SMYEHM YEH-stee GLOO-tehn|gluten free celiac allergy
+Without milk, please.|Bez mlijeka, molim.|behz MLYEH-kah MOH-leem|no milk dairy lactose
+No sugar, please.|Bez šećera, molim.|behz SHEH-cheh-rah MOH-leem|sugar free low carb
+No bread, please.|Bez kruha, molim.|behz KROO-hah MOH-leem|without bread low carb hljeb
+Without sauce, please.|Bez umaka, molim.|behz OO-mah-kah MOH-leem|no sauce dressing
+On the side, please.|Sa strane, molim.|sah STRAH-neh MOH-leem|separate sauce
+I don’t eat meat.|Ne jedem meso.|neh YEH-dehm MEH-soh|vegetarian
+Do you have vegan dishes?|Imate li veganska jela?|EE-mah-teh lee veh-GAHN-skah YEH-lah|plant based
+Is it spicy?|Je li ljuto?|yeh lee LYOO-toh|hot pepper
+Grilled meat|Meso s roštilja|MEH-soh s ROH-shtee-lyah|barbecue bbq grill
+Grilled fish|Riba na žaru|REE-bah nah ZHAH-roo|seafood grill
+Lightly cooked, please.|Slabije pečeno, molim.|SLAH-bee-yeh peh-CHEH-noh MOH-leem|steak less cooked medium rare
+Well done, please.|Dobro pečeno, molim.|DOH-broh peh-CHEH-noh MOH-leem|steak fully cooked
+Tap water, please.|Vodu iz slavine, molim.|VOH-doo eez SLAH-vee-neh MOH-leem|water
+Still water|Negazirana voda|neh-gah-ZEE-rah-nah VOH-dah|plain water no gas
+Sparkling water|Gazirana voda|gah-ZEE-rah-nah VOH-dah|mineral carbonated fizzy
+A coffee with milk, please.|Kavu s mlijekom, molim.|KAH-voo s MLYEH-kohm MOH-leem|cafe kava kafa kahva
+A black coffee, please.|Crnu kavu, molim.|TSR-noo KAH-voo MOH-leem|espresso coffee
+Two beers, please.|Dva piva, molim.|dvah PEE-vah MOH-leem|beer drinks
+A glass of red wine, please.|Čašu crnog vina, molim.|CHAH-shoo TSR-nohg VEE-nah MOH-leem|wine
+A glass of white wine, please.|Čašu bijelog vina, molim.|CHAH-shoo BYEH-lohg VEE-nah MOH-leem|wine
+Enjoy your meal!|Dobar tek!|DOH-bahr tehk|bon appetit
+It’s delicious!|Jako je ukusno!|YAH-koh yeh OO-koos-noh|food tasty
+Can I get this to go?|Može li ovo za van?|MOH-zheh lee OH-voh zah vahn|takeaway take out leftovers
+The bill, please.|Račun, molim.|rah-CHOON MOH-leem|check pay receipt restaurant
+Can we pay separately?|Možemo li platiti odvojeno?|MOH-zheh-moh lee PLAH-tee-tee ohd-VOH-yeh-noh|split bill separate checks
+Breakfast|Doručak|DOH-roo-chahk|morning
+Lunch|Ručak|ROO-chahk|midday
+Dinner|Večera|VEH-cheh-rah|supper
+Water|Voda|VOH-dah|drink
+Coffee|Kava|KAH-vah|kafa kahva cafe
+Tea|Čaj|chye|drink
+Juice|Sok|sohk|drink
+Beer|Pivo|PEE-voh|drink
+Wine|Vino|VEE-noh|drink
+Without alcohol|Bez alkohola|behz ahl-koh-HOH-lah|alcohol free nonalcoholic
+Bread|Kruh|krooh|hljeb hleb bakery
+Cheese|Sir|seer|dairy
+Eggs|Jaja|YAH-yah|egg
+Butter|Maslac|MAH-slahts|dairy
+Milk|Mlijeko|MLYEH-koh|mleko dairy
+Salt|Sol|sohl|seasoning
+Black pepper|Papar|PAH-pahr|biber
+Sugar|Šećer|SHEH-chehr|sweet
+Chicken|Piletina|pee-LEH-tee-nah|meat
+Beef|Govedina|goh-VEH-dee-nah|meat
+Pork|Svinjetina|svee-NYEH-tee-nah|meat
+Lamb|Janjetina|yah-NYEH-tee-nah|meat
+Fish|Riba|REE-bah|seafood
+Shellfish and crustaceans|Školjke i rakovi|SHKOH-lykeh ee RAH-koh-vee|shellfish shrimp seafood mussels allergy
+Soup|Juha|YOO-hah|supa
+Salad|Salata|sah-LAH-tah|vegetables
+Vegetables|Povrće|POH-vr-cheh|veggies
+Fruit|Voće|VOH-cheh|produce
+Potatoes|Krumpir|KROOM-peer|krompir
+Dessert|Desert|deh-SEHRT|sweets
+Ice cream|Sladoled|SLAH-doh-lehd|dessert
+Fork|Vilica|VEE-lee-tsah|cutlery
+Knife|Nož|nohzh|cutlery
+Spoon|Žlica|ZHLEE-tsah|cutlery kašika
+Napkin|Salveta|sahl-VEH-tah|serviette
+@directions|Directions|Smjerovi
+Where is the restroom?|Gdje je zahod?|gdyeh yeh ZAH-hohd|wc toilet bathroom washroom loo toalet
+Where are we?|Gdje smo?|gdyeh smoh|location map
+How do I get there?|Kako da dođem tamo?|KAH-koh dah DOH-jehm TAH-moh|directions route
+Can you show me on the map?|Možete li mi pokazati na karti?|MOH-zheh-teh lee mee poh-KAH-zah-tee nah KAHR-tee|map show directions
+Is it far?|Je li daleko?|yeh lee dah-LEH-koh|distance
+How long does it take on foot?|Koliko treba pješice?|KOH-lee-koh TREH-bah PYEH-shee-tseh|walk walking time
+Is this the right way?|Je li ovo pravi put?|yeh lee OH-voh PRAH-vee poot|directions road
+We’re lost.|Izgubili smo se.|eez-GOO-bee-lee smoh seh|help location
+Where is the old town?|Gdje je stari grad?|gdyeh yeh STAH-ree grahd|historic center old city
+Where is the nearest grocery store?|Gdje je najbliža trgovina hranom?|gdyeh yeh NYE-blee-zhah tr-GOH-vee-nah HRAH-nohm|market supermarket food groceries
+Where’s the nearest bus stop?|Gdje je najbliža autobusna stanica?|gdyeh yeh NYE-blee-zhah ah-oo-TOH-boos-nah STAH-nee-tsah|bus station transit
+Straight ahead|Ravno|RAHV-noh|forward
+Turn left.|Skrenite lijevo.|SKREH-nee-teh LYEH-voh|directions turn
+Turn right.|Skrenite desno.|SKREH-nee-teh DEH-snoh|directions turn
+Left|Lijevo|LYEH-voh|levo
+Right|Desno|DEH-snoh|direction
+Here|Ovdje|OHV-dyeh|ovde location
+There|Tamo|TAH-moh|location
+Near|Blizu|BLEE-zoo|close nearby
+Far|Daleko|dah-LEH-koh|distance
+Across the street|Preko puta|PREH-koh POO-tah|opposite
+Behind|Iza|EE-zah|back
+In front of|Ispred|EES-prehd|before
+Next to|Pokraj|POH-kray|beside
+Upstairs|Na katu|nah KAH-too|above
+Downstairs|Dolje|DOH-lyeh|below down
+Street|Ulica|OO-lee-tsah|road address
+Square|Trg|trg|plaza
+Bridge|Most|mohst|river crossing
+City center|Središte grada|SREH-deesh-teh GRAH-dah|centre downtown centar
+Entrance|Ulaz|OO-lahz|enter signs door
+Exit|Izlaz|EEZ-lahz|leave signs door
+Open|Otvoreno|oht-VOH-reh-noh|hours sign
+Closed|Zatvoreno|zaht-VOH-reh-noh|hours sign
+Push|Guraj|GOO-rye|door
+Pull|Vuci|VOO-tsee|door
+No entry|Zabranjen ulaz|zah-BRAH-nyehn OO-lahz|sign forbidden
+Watch your step.|Pazite na stepenicu.|PAH-zee-teh nah steh-PEH-nee-tsoo|caution stairs
+@transport|Transport|Prijevoz
+Could you call a taxi?|Možete li pozvati taksi?|MOH-zheh-teh lee poh-ZVAH-tee TAHK-see|cab ride
+How much is the ride?|Koliko košta vožnja?|KOH-lee-koh KOHSH-tah VOHZH-nyah|fare taxi price
+To this address, please.|Na ovu adresu, molim.|nah OH-voo ah-DREH-soo MOH-leem|taxi hotel
+Please stop here.|Molim vas, stanite ovdje.|MOH-leem vahs STAH-nee-teh OHV-dyeh|taxi pull over
+Please wait for us.|Molim vas, pričekajte nas.|MOH-leem vahs pree-CHEH-kye-teh nahs|driver taxi
+Which bus goes to the center?|Koji autobus ide do centra?|KOH-yee ah-OO-toh-boos EE-deh doh TSEHN-trah|downtown transport
+Does this bus go to the airport?|Ide li ovaj autobus do zračne luke?|EE-deh lee OH-vye ah-OO-toh-boos doh ZRAHCH-neh LOO-keh|airport bus shuttle
+Where can we buy tickets?|Gdje možemo kupiti karte?|gdyeh MOH-zheh-moh KOO-pee-tee KAHR-teh|ticket office
+Two return tickets, please.|Dvije povratne karte, molim.|dvyeh POH-vraht-neh KAHR-teh MOH-leem|round trip return tickets
+One way, please.|U jednom smjeru, molim.|oo YEHD-nohm SMYEH-roo MOH-leem|single one-way ticket
+Where do we get off?|Gdje trebamo izaći?|gdyeh TREH-bah-moh EE-zah-chee|bus stop
+When is the last bus?|Kada vozi zadnji autobus?|KAH-dah VOH-zee ZAHD-nyee ah-OO-toh-boos|schedule time
+Where is the ferry terminal?|Gdje je trajektna luka?|gdyeh yeh trah-YEHKT-nah LOO-kah|harbor port
+When does the next ferry leave?|Kada polazi sljedeći trajekt?|KAH-dah POH-lah-zee SLYEH-deh-chee TRAH-yehkt|boat timetable
+Has the ferry been canceled?|Je li trajekt otkazan?|yeh lee TRAH-yehkt OHT-kah-zahn|cancelled boat
+Bus station|Autobusni kolodvor|ah-oo-TOH-boos-nee koh-LOHD-vohr|terminal stanica
+Train station|Željeznički kolodvor|zheh-lyehz-NEECH-kee koh-LOHD-vohr|railway stanica
+Train|Vlak|vlahk|voz rail
+Bus|Autobus|ah-OO-toh-boos|coach
+Tram|Tramvaj|TRAHM-vye|streetcar
+Taxi|Taksi|TAHK-see|cab
+Ferry|Trajekt|TRAH-yehkt|boat
+Ticket|Karta|KAHR-tah|fare
+Platform|Peron|peh-ROHN|train bus
+Timetable|Vozni red|VOHZ-nee rehd|schedule
+Next stop|Sljedeća stanica|SLYEH-deh-chah STAH-nee-tsah|bus tram
+Round trip|Povratno putovanje|POH-vraht-noh poo-TOH-vah-nyeh|return
+@driving|Driving & borders|Vožnja i granice
+Where is the rental car desk?|Gdje je šalter za najam automobila?|gdyeh yeh SHAHL-tehr zah NAH-yahm ah-oo-toh-MOH-bee-lah|rent a car rental van
+We reserved a van.|Rezervirali smo kombi.|reh-zehr-VEE-rah-lee smoh KOHM-bee|rental booked
+Can we take this car across the border?|Smijemo li ovim autom preko granice?|SMYEH-moh lee OH-veem AH-oo-tohm PREH-koh GRAH-nee-tseh|cross border rental permission
+Is insurance valid in Bosnia and Herzegovina?|Vrijedi li osiguranje u Bosni i Hercegovini?|VRYEH-dee lee oh-see-GOO-rah-nyeh oo BOHS-nee ee hehr-tseh-GOH-vee-nee|coverage border rental bih
+Is insurance valid in Montenegro?|Vrijedi li osiguranje u Crnoj Gori?|VRYEH-dee lee oh-see-GOO-rah-nyeh oo TSR-noy GOH-ree|coverage border rental
+May we take the van on a ferry?|Smijemo li kombijem na trajekt?|SMYEH-moh lee KOHM-bee-yehm nah TRAH-yehkt|rental car permission boat
+Could we get that in writing?|Možemo li to dobiti napismeno?|MOH-zheh-moh lee toh DOH-bee-tee nah-PEES-meh-noh|written confirmation permission
+How much is the deposit?|Koliki je polog?|KOH-lee-kee yeh POH-lohg|rental hold amount
+What’s included in the price?|Što je uključeno u cijenu?|shtoh yeh oo-KLYOO-cheh-noh oo TSYEH-noo|insurance costs fees
+Can we return the car early?|Možemo li ranije vratiti auto?|MOH-zheh-moh lee RAH-nee-yeh VRAH-tee-tee AH-oo-toh|rental drop off
+Where do we return the car?|Gdje vraćamo auto?|gdyeh VRAH-chah-moh AH-oo-toh|rental return dropoff
+This scratch was already here.|Ova je ogrebotina već bila tu.|OH-vah yeh oh-greh-BOH-tee-nah vehch BEE-lah too|rental existing damage
+Does the car have winter tires?|Ima li auto zimske gume?|EE-mah lee AH-oo-toh ZEEM-skeh GOO-meh|snow tyres car
+Do we need snow chains?|Trebaju li nam lanci za snijeg?|TREH-bah-yoo lee nahm LAHN-tsee zah snyehg|winter tires
+Do you have a child seat?|Imate li dječju sjedalicu?|EE-mah-teh lee DYEHCH-yoo syeh-DAH-lee-tsoo|rental car baby
+Here are our passports.|Ovo su naše putovnice.|OH-voh soo NAH-sheh POO-tohv-nee-tseh|documents border kontrola pasoši
+We’re here on vacation.|Ovdje smo na odmoru.|OHV-dyeh smoh nah OHD-moh-roo|holiday tourism border
+We’re here for a day trip.|Došli smo na jednodnevni izlet.|DOH-shlee smoh nah yehd-noh-DNEHV-nee EEZ-leht|visit sightseeing border
+We’re going back today.|Danas se vraćamo.|DAH-nahs seh VRAH-chah-moh|return border
+We’re traveling together.|Putujemo zajedno.|POO-too-yeh-moh ZAH-yehd-noh|family border group
+Which documents do you need?|Koje dokumente trebate?|KOH-yeh doh-koo-MEHN-teh TREH-bah-teh|paperwork border
+Where is the border crossing?|Gdje je granični prijelaz?|gdyeh yeh GRAH-neech-nee PRYEH-lahz|border control
+How long is the wait at the border?|Koliko se čeka na granici?|KOH-lee-koh seh CHEH-kah nah GRAH-nee-tsee|border line queue delay
+Is the road open?|Je li cesta otvorena?|yeh lee TSEH-stah oht-VOH-reh-nah|route driving
+Where’s the detour?|Gdje je obilazak?|gdyeh yeh oh-BEE-lah-zahk|diversion road closed bypass
+Can we park here?|Smijemo li ovdje parkirati?|SMYEH-moh lee OHV-dyeh pahr-KEE-rah-tee|parking allowed
+How do I pay for parking?|Kako mogu platiti parkiranje?|KAH-koh MOH-goo PLAH-tee-tee pahr-KEE-rah-nyeh|parking meter ticket
+Where is the nearest gas station?|Gdje je najbliža benzinska postaja?|gdyeh yeh NYE-blee-zhah behn-ZEEN-skah POH-stah-yah|petrol fuel pump benzinska pumpa
+Which fuel does this car take?|Koje gorivo ide u ovaj auto?|KOH-yeh GOH-ree-voh EE-deh oo OH-vye AH-oo-toh|gas diesel petrol
+A full tank, please.|Pun spremnik, molim.|poon SPREHM-neek MOH-leem|gas station fill up fuel
+We have a flat tire.|Pukla nam je guma.|POO-klah nahm yeh GOO-mah|puncture tyre
+Our car broke down.|Pokvario nam se auto.|poh-KVAH-ree-oh nahm seh AH-oo-toh|breakdown rental roadside
+We need roadside assistance.|Trebamo pomoć na cesti.|TREH-bah-moh POH-mohch nah TSEH-stee|tow truck breakdown
+Driver’s license|Vozačka dozvola|voh-ZAHCH-kah DOH-zvoh-lah|driving licence
+International driving permit|Međunarodna vozačka dozvola|meh-joo-NAH-rohd-nah voh-ZAHCH-kah DOH-zvoh-lah|idp international drivers license
+Vehicle registration|Prometna dozvola|PROH-meht-nah DOH-zvoh-lah|car registration papers
+Insurance|Osiguranje|oh-see-GOO-rah-nyeh|coverage
+Customs|Carina|TSAH-ree-nah|border
+Border|Granica|GRAH-nee-tsah|crossing
+Car|Automobil|ah-oo-toh-MOH-beel|auto vehicle
+Van|Kombi|KOHM-bee|minivan
+Gasoline|Benzin|BEHN-zeen|petrol fuel gas
+Diesel|Dizel|DEE-zehl|fuel
+Toll|Cestarina|tseh-STAH-ree-nah|highway tolls
+Highway|Autocesta|ah-oo-toh-TSEH-stah|motorway autoput freeway
+Speed limit|Ograničenje brzine|oh-grah-nee-CHEH-nyeh br-ZEE-neh|driving
+Parking lot|Parkiralište|pahr-kee-RAH-leesh-teh|car park parking garage
+No parking|Zabranjeno parkiranje|zah-BRAH-nyeh-noh pahr-KEE-rah-nyeh|sign forbidden
+Road closed|Cesta je zatvorena|TSEH-stah yeh zaht-VOH-reh-nah|closure traffic
+Detour|Obilazak|oh-BEE-lah-zahk|obilaznica diversion bypass
+Slippery road|Skliska cesta|SKLEE-skah TSEH-stah|icy caution
+@money|Money & shopping|Novac i kupnja
+How much is this?|Koliko ovo košta?|KOH-lee-koh OH-voh KOHSH-tah|cost price shopping
+Can I pay by card?|Mogu li platiti karticom?|MOH-goo lee PLAH-tee-tee KAHR-tee-tsohm|credit card debit visa mastercard
+Do you take cash?|Primate li gotovinu?|PREE-mah-teh lee goh-TOH-vee-noo|money cash
+I’ll pay in cash.|Platit ću gotovinom.|PLAH-teet choo goh-TOH-vee-nohm|pay money
+Can I pay in euros?|Mogu li platiti u eurima?|MOH-goo lee PLAH-tee-tee oo EH-oo-ree-mah|eur cash currency
+In local currency, please.|U domaćoj valuti, molim.|oo doh-MAH-choy vah-LOO-tee MOH-leem|dcc conversion card pay
+No conversion, please.|Bez konverzije, molim.|behz kohn-VEHR-zee-yeh MOH-leem|dcc exchange atm credit card
+Where’s the nearest ATM?|Gdje je najbliži bankomat?|gdyeh yeh NYE-blee-zhee bahn-koh-MAHT|cash machine money withdraw
+I need to withdraw cash.|Trebam podići gotovinu.|TREH-bahm POH-dee-chee goh-TOH-vee-noo|atm bank money
+Where can I exchange money?|Gdje mogu zamijeniti novac?|gdyeh MOH-goo zah-MYEH-nee-tee NOH-vahts|currency exchange cash
+What’s the exchange rate?|Koliki je tečaj?|KOH-lee-kee yeh TEH-chye|currency money bank
+Is there a fee?|Plaća li se naknada?|PLAH-chah lee seh NAH-knah-dah|commission surcharge extra charge
+How much will I get after fees?|Koliko ću dobiti nakon svih naknada?|KOH-lee-koh choo DOH-bee-tee NAH-kohn sveeh NAH-knah-dah|exchange money commission net cash
+Do you have change?|Imate li sitniša?|EE-mah-teh lee SEET-nee-shah|coins small bills
+Could I have a receipt?|Mogu li dobiti račun?|MOH-goo lee DOH-bee-tee rah-CHOON|invoice bill check
+Keep the change.|U redu je, zadržite ostatak.|oo REH-doo yeh zah-DR-zhee-teh oh-STAH-tahk|tip gratuity
+My card was declined.|Kartica mi je odbijena.|KAHR-tee-tsah mee yeh OHD-bee-yeh-nah|credit card payment failed
+I was charged twice.|Dvaput mi je naplaćeno.|DVAH-poot mee yeh nah-PLAH-cheh-noh|double payment overcharged
+Can I try it on?|Mogu li ovo probati?|MOH-goo lee OH-voh PROH-bah-tee|clothing fitting
+I’m just looking, thanks.|Samo gledam, hvala.|SAH-moh GLEH-dahm HVAH-lah|shopping browse
+Do you have a larger size?|Imate li veći broj?|EE-mah-teh lee VEH-chee broy|clothing bigger shoe
+Do you have a smaller size?|Imate li manji broj?|EE-mah-teh lee MAH-nyee broy|clothing small shoe
+A bag, please.|Vrećicu, molim.|VREH-chee-tsoo MOH-leem|shopping bag
+What time do you close?|Kada zatvarate?|KAH-dah zaht-VAH-rah-teh|opening hours shut
+Are you open tomorrow?|Radite li sutra?|RAH-dee-teh lee SOO-trah|business hours holiday
+ATM|Bankomat|bahn-koh-MAHT|cash machine
+Currency exchange|Mjenjačnica|myeh-NYAHCH-nee-tsah|change money
+Cash|Gotovina|goh-TOH-vee-nah|money
+Credit card|Kreditna kartica|kreh-DEET-nah KAHR-tee-tsah|pay
+Euro|Euro|EH-oo-roh|eur €
+Convertible mark|Konvertibilna marka|kohn-vehr-TEE-beel-nah MAHR-kah|bam km bosnia currency
+Price|Cijena|TSYEH-nah|cost
+Discount|Popust|POH-poost|sale offer
+Expensive|Skupo|SKOO-poh|costly
+Cheap|Jeftino|YEHF-tee-noh|inexpensive
+Shop|Trgovina|tr-GOH-vee-nah|store dućan prodavnica shopping
+Market|Tržnica|TRZH-nee-tsah|farmers market bazaar pijaca
+Bakery|Pekarnica|peh-KAHR-nee-tsah|pekara bread
+Cash register|Blagajna|blah-GUY-nah|checkout cashier
+Tip|Napojnica|nah-POY-nee-tsah|gratuity
+@emergency|Help & health|Pomoć i zdravlje
+Help!|Upomoć!|oo-POH-mohch|emergency urgent help me sos
+Can you help me?|Možete li mi pomoći?|MOH-zheh-teh lee mee poh-MOH-chee|help assistance
+Call an ambulance!|Zovite hitnu pomoć!|ZOH-vee-teh HEET-noo POH-mohch|emergency medical ambulance help
+Call the police!|Zovite policiju!|ZOH-vee-teh poh-LEE-tsee-yoo|emergency police help theft
+Fire!|Požar!|POH-zhahr|emergency fire
+Call the fire department!|Zovite vatrogasce!|ZOH-vee-teh vah-troh-GAHS-tseh|emergency firefighters
+It’s an emergency.|Hitno je.|HEET-noh yeh|urgent help
+We need a doctor.|Trebamo liječnika.|TREH-bah-moh LYEHCH-nee-kah|medical help doktor
+Where’s the nearest hospital?|Gdje je najbliža bolnica?|gdyeh yeh NYE-blee-zhah BOHL-nee-tsah|emergency medical
+Where is the pharmacy?|Gdje je ljekarna?|gdyeh yeh lyeh-KAHR-nah|apoteka medicine drugstore
+Which pharmacy is open now?|Koja je ljekarna sada otvorena?|KOH-yah yeh lyeh-KAHR-nah SAH-dah oht-VOH-reh-nah|dežurna apoteka chemist night
+I don’t feel well.|Nije mi dobro.|NEE-yeh mee DOH-broh|sick illness medical ill
+I can’t breathe.|Ne mogu disati.|neh MOH-goo DEE-sah-tee|emergency breathing choking
+My chest hurts.|Boli me u prsima.|BOH-lee meh oo PR-see-mah|chest pain emergency
+I’m having an allergic reaction.|Imam alergijsku reakciju.|EE-mahm ah-LEHR-geey-skoo reh-AHK-tsee-yoo|allergy anaphylaxis emergency
+I have a severe allergy.|Imam tešku alergiju.|EE-mahm TEHSH-koo ah-LEHR-gee-yoo|allergic emergency
+I’m allergic to penicillin.|Imam alergiju na penicilin.|EE-mahm ah-LEHR-gee-yoo nah peh-nee-tsee-LEEN|allergy medication
+I have diabetes.|Imam dijabetes.|EE-mahm dee-yah-BEH-tehs|diabetic blood sugar
+I feel dizzy.|Vrti mi se.|VR-tee mee seh|dizziness faint
+My head hurts.|Boli me glava.|BOH-lee meh GLAH-vah|headache pain
+My stomach hurts.|Boli me trbuh.|BOH-lee meh TR-booh|stomachache abdominal pain
+It hurts here.|Ovdje me boli.|OHV-dyeh meh BOH-lee|pain injury
+I have a fever.|Imam temperaturu.|EE-mahm tehm-peh-rah-TOO-roo|ill sick temperature
+I need my medication.|Trebam svoj lijek.|TREH-bahm svoy lyehk|medicine prescription pharmacy
+I need an interpreter.|Trebam tumača.|TREH-bahm too-MAH-chah|translator language help
+Please stay with me.|Molim vas, ostanite sa mnom.|MOH-leem vahs oh-STAH-nee-teh sah mnohm|help alone
+There’s been an accident.|Dogodila se nesreća.|doh-GOH-dee-lah seh NEH-sreh-chah|emergency car crash
+Someone is hurt.|Netko je ozlijeđen.|NEHT-koh yeh ohz-LYEH-jehn|injured emergency
+I can’t find my passport.|Ne mogu naći putovnicu.|neh MOH-goo NAH-chee POO-tohv-nee-tsoo|lost passport border embassy
+My wallet was stolen.|Ukrali su mi novčanik.|oo-KRAH-lee soo mee nov-CHAH-neek|lost wallet theft police
+I can’t find my phone.|Ne mogu naći mobitel.|neh MOH-goo NAH-chee MOH-bee-tehl|missing lost cell phone
+I can’t find my family.|Ne mogu naći svoju obitelj.|neh MOH-goo NAH-chee SVOH-yoo OH-bee-tehly|lost missing family
+Please call this number.|Molim vas, nazovite ovaj broj.|MOH-leem vahs nah-ZOH-vee-teh OH-vye broy|contact phone emergency
+I need to contact the embassy.|Moram se javiti veleposlanstvu.|MOH-rahm seh YAH-vee-tee veh-leh-POH-slahn-stvoo|consulate ambasada passport
+Stop!|Stanite!|STAH-nee-teh|danger
+Leave me alone!|Pustite me na miru!|POO-stee-teh meh nah MEE-roo|safety
+Danger|Opasnost|oh-PAHS-nohst|warning
+Emergency exit|Izlaz u nuždi|EEZ-lahz oo NOOZH-dee|escape
+Pharmacy|Ljekarna|lyeh-KAHR-nah|apoteka drugstore chemist
+Hospital|Bolnica|BOHL-nee-tsah|medical
+Police|Policija|poh-LEE-tsee-yah|emergency
+Doctor|Liječnik|LYEHCH-neek|doktor physician medical
+Medicine|Lijek|lyehk|medication lek
+Prescription|Recept|reh-TSEHPT|medicine pharmacy
+Bandage|Zavoj|ZAH-voy|injury
+@time|Time & dates|Vrijeme i datumi
+What time is it?|Koliko je sati?|KOH-lee-koh yeh SAH-tee|clock time now
+At what time?|U koliko sati?|oo KOH-lee-koh SAH-tee|when hour
+How long will it take?|Koliko će trajati?|KOH-lee-koh cheh TRAH-yah-tee|duration time
+When do you open?|Kada otvarate?|KAH-dah oht-VAH-rah-teh|hours opening
+Can we come earlier?|Možemo li doći ranije?|MOH-zheh-moh lee DOH-chee RAH-nee-yeh|early time schedule
+We’re running late.|Kasnimo.|KAHS-nee-moh|delayed arrival
+In five minutes|Za pet minuta|zah peht mee-NOO-tah|5 min time
+In half an hour|Za pola sata|zah POH-lah SAH-tah|30 minutes
+At four in the morning|U četiri ujutro|oo CHEH-tee-ree oo-YOO-troh|4 am early 04:00
+At noon|U podne|oo POHD-neh|midday 12 pm
+At midnight|U ponoć|oo POH-nohch|12 am
+Right now|Odmah|OHD-mah|immediately
+Now|Sada|SAH-dah|current
+Today|Danas|DAH-nahs|day
+Tomorrow|Sutra|SOO-trah|next day
+Yesterday|Jučer|YOO-chehr|previous day
+Tonight|Večeras|VEH-cheh-rahs|this evening
+Tomorrow morning|Sutra ujutro|SOO-trah oo-YOO-troh|early
+Day after tomorrow|Prekosutra|preh-koh-SOO-trah|two days
+Morning|Jutro|YOO-troh|am
+Afternoon|Poslijepodne|poh-slyeh-POHD-neh|pm
+Evening|Večer|VEH-chehr|pm
+Night|Noć|nohch|late
+Minute|Minuta|mee-NOO-tah|time
+Hour|Sat|saht|clock time watch
+Day|Dan|dahn|time
+Week|Tjedan|TYEH-dahn|sedmica nedelja
+Month|Mjesec|MYEH-sehts|time
+Year|Godina|GOH-dee-nah|date
+Early|Rano|RAH-noh|time
+Late|Kasno|KAHS-noh|time
+Later|Kasnije|KAHS-nee-yeh|time
+Before|Prije|PRYEH|earlier
+After|Poslije|POH-slyeh|later
+Monday|Ponedjeljak|poh-NEH-dyeh-lyahk|mon pon
+Tuesday|Utorak|OO-toh-rahk|tue uto
+Wednesday|Srijeda|SRYEH-dah|wed sri
+Thursday|Četvrtak|cheht-VR-tahk|thu čet
+Friday|Petak|PEH-tahk|fri pet
+Saturday|Subota|SOO-boh-tah|sat sub
+Sunday|Nedjelja|neh-DYEH-lyah|sun ned
+January|Siječanj|SYEH-chany|jan januar
+February|Veljača|VEH-lyah-chah|feb februar
+March|Ožujak|OH-zhoo-yahk|mar mart
+April|Travanj|TRAH-vany|apr
+May|Svibanj|SVEE-bany|maj
+June|Lipanj|LEE-pany|jun
+July|Srpanj|SR-pany|jul
+August|Kolovoz|KOH-loh-vohz|aug avgust
+September|Rujan|ROO-yahn|sep septembar
+October|Listopad|LEE-stoh-pahd|oct oktobar
+November|Studeni|STOO-deh-nee|nov novembar
+December|Prosinac|PROH-see-nahts|dec decembar
+@numbers|Numbers|Brojevi
+Zero|Nula|NOO-lah|0
+One|Jedan|YEH-dahn|1 jedna jedno
+Two|Dva|dvah|2 dvije
+Three|Tri|tree|3
+Four|Četiri|CHEH-tee-ree|4
+Five|Pet|peht|5
+Six|Šest|shehst|6
+Seven|Sedam|SEH-dahm|7
+Eight|Osam|OH-sahm|8
+Nine|Devet|DEH-veht|9
+Ten|Deset|DEH-seht|10
+Eleven|Jedanaest|yeh-DAH-nah-ehst|11
+Twelve|Dvanaest|DVAH-nah-ehst|12
+Thirteen|Trinaest|TREE-nah-ehst|13
+Fourteen|Četrnaest|cheh-TR-nah-ehst|14
+Fifteen|Petnaest|PEHT-nah-ehst|15
+Sixteen|Šesnaest|SHEHS-nah-ehst|16
+Seventeen|Sedamnaest|seh-DAHM-nah-ehst|17
+Eighteen|Osamnaest|oh-SAHM-nah-ehst|18
+Nineteen|Devetnaest|deh-VEHT-nah-ehst|19
+Twenty|Dvadeset|DVAH-deh-seht|20
+Twenty-one|Dvadeset jedan|DVAH-deh-seht YEH-dahn|21
+Thirty|Trideset|TREE-deh-seht|30
+Forty|Četrdeset|cheh-tr-DEH-seht|40
+Fifty|Pedeset|peh-DEH-seht|50
+Sixty|Šezdeset|shehz-DEH-seht|60
+Seventy|Sedamdeset|seh-dahm-DEH-seht|70
+Eighty|Osamdeset|oh-sahm-DEH-seht|80
+Ninety|Devedeset|deh-veh-DEH-seht|90
+One hundred|Sto|stoh|100 stotinu
+Two hundred|Dvjesto|DVYEH-stoh|200
+Five hundred|Petsto|PEHT-stoh|500
+One thousand|Tisuću|TEE-soo-choo|1000 tisuća hiljada
+First|Prvi|PR-vee|1st
+Second|Drugi|DROO-gee|2nd
+Third|Treći|TREH-chee|3rd
+Half|Pola|POH-lah|1/2
+A little|Malo|MAH-loh|small amount
+More|Više|VEE-sheh|extra
+Less|Manje|MAH-nyeh|fewer
+Enough|Dosta|DOH-stah|sufficient
+@people|People|Ljudi
+My wife|Moja supruga|MOH-yah SOO-proo-gah|žena spouse
+My husband|Moj suprug|moy SOO-proog|muž spouse
+My family|Moja obitelj|MOH-yah OH-bee-tehly|porodica relatives
+My parents|Moji roditelji|MOH-yee roh-DEE-teh-lyee|family
+My wife’s parents|Roditelji moje supruge|roh-DEE-teh-lyee MOH-yeh SOO-proo-geh|in laws in-laws family
+My wife’s sister|Sestra moje supruge|SEH-strah MOH-yeh SOO-proo-geh|sister in law sister-in-law family
+My wife’s father|Moj tast|moy tahst|father in law father-in-law family
+My wife’s mother|Moja punica|MOH-yah POO-nee-tsah|mother in law mother-in-law family
+Mother|Majka|MYE-kah|mom mum mama family
+Father|Otac|OH-tahts|dad papa tata family
+Sister|Sestra|SEH-strah|family
+Brother|Brat|braht|family
+Daughter|Kći|kchee|family
+Son|Sin|seen|family
+Child|Dijete|DYEH-teh|kid family
+Children|Djeca|DYEH-tsah|kids family
+Adult|Odrasla osoba|oh-DRAH-slah OH-soh-bah|person
+Friend (male)|Prijatelj|PREE-yah-tehly|buddy
+Friend (female)|Prijateljica|pree-yah-TEH-lyee-tsah|friend
+Guest|Gost|gohst|visitor
+Driver|Vozač|voh-ZAHCH|transport
+We’re a group of five.|Ima nas petero.|EE-mah nahs PEH-teh-roh|5 people family five of us
+There are six of us.|Ima nas šestero.|EE-mah nahs SHEH-steh-roh|6 people group family
+We’re waiting for our family.|Čekamo svoju obitelj.|CHEH-kah-moh SVOH-yoo OH-bee-tehly|family meeting point
+This is our first visit.|Ovo nam je prvi posjet.|OH-voh nahm yeh PR-vee POH-syeht|first time here
+Could you take a photo of us?|Možete li nas fotografirati?|MOH-zheh-teh lee nahs foh-toh-grah-FEE-rah-tee|picture photo camera
+@phone|Phone & power|Mobitel i struja
+What’s the Wi-Fi password?|Koja je lozinka za Wi-Fi?|KOH-yah yeh LOH-zeen-kah zah WYE-fye|wifi internet code access network
+Is there free Wi-Fi?|Ima li besplatnog interneta?|EE-mah lee behs-PLAHT-nohg een-tehr-NEH-tah|wifi internet
+Can I charge my phone here?|Mogu li ovdje napuniti mobitel?|MOH-goo lee OHV-dyeh nah-POO-nee-tee MOH-bee-tehl|power battery plug phone charger
+Do you have a charger?|Imate li punjač?|EE-mah-teh lee POO-nyahch|power phone cable
+I need a plug adapter.|Trebam adapter za utičnicu.|TREH-bahm ah-DAHP-tehr zah OO-teech-nee-tsoo|travel adaptor charger outlet socket power
+Where is the outlet?|Gdje je utičnica?|gdyeh yeh OO-teech-nee-tsah|power plug socket electricity
+My battery is dead.|Baterija mi je prazna.|bah-TEH-ree-yah mee yeh PRAHZ-nah|phone charge power
+I have no signal.|Nemam signala.|NEH-mahm seeg-NAH-lah|reception service phone mobile network
+Can I use your phone?|Mogu li se poslužiti vašim telefonom?|MOH-goo lee seh poh-SLOO-zhee-tee VAH-sheem teh-leh-FOH-nohm|call borrow
+Please send me the address.|Molim vas, pošaljite mi adresu.|MOH-leem vahs poh-SHAH-lyee-teh mee ah-DREH-soo|text message location
+Can you send me the location?|Možete li mi poslati lokaciju?|MOH-zheh-teh lee mee POH-slah-tee loh-KAH-tsee-yoo|share map pin gps
+Could you email me?|Možete li mi poslati e-poruku?|MOH-zheh-teh lee mee POH-slah-tee eh-POH-roo-koo|e-mail contact
+Do you sell SIM cards?|Prodajete li SIM kartice?|proh-DAH-yeh-teh lee seem KAHR-tee-tseh|phone esim mobile data
+Phone number|Telefonski broj|teh-leh-FOHN-skee broy|contact call
+Cell phone|Mobitel|MOH-bee-tehl|mobile phone telefon
+Password|Lozinka|LOH-zeen-kah|wifi šifra
+Charger|Punjač|POO-nyahch|phone power cable
+Adapter|Adapter|ah-DAHP-tehr|plug travel adaptor
+Charging cable|Kabel za punjenje|KAH-behl zah POO-nyeh-nyeh|charger cord usb
+Portable charger|Prijenosna baterija|pryeh-NOHS-nah bah-TEH-ree-yah|battery pack power bank powerbank
+Electricity|Struja|STROO-yah|power
+@places|Places & weather|Mjesta i vrijeme
+Croatia|Hrvatska|HR-vaht-skah|country
+Bosnia and Herzegovina|Bosna i Hercegovina|BOHS-nah ee hehr-tseh-GOH-vee-nah|bosnia herzegovina bih country
+Montenegro|Crna Gora|TSR-nah GOH-rah|country
+Croatian language|Hrvatski jezik|HR-vaht-skee YEH-zeek|croatia
+English language|Engleski jezik|ehn-GLEH-skee YEH-zeek|english
+Zagreb|Zagreb|ZAH-grehb|city
+Dubrovnik|Dubrovnik|doo-BROHV-neek|city
+Split|Split|spleet|city
+Cavtat|Cavtat|TSAHV-taht|town
+Ston|Ston|stohn|town
+Mostar|Mostar|MOH-stahr|city
+Trebinje|Trebinje|TREH-bee-nyeh|city
+Kotor|Kotor|KOH-tohr|town
+Perast|Perast|PEH-rahst|town
+Sarajevo|Sarajevo|sah-rah-YEH-voh|city
+Adriatic Sea|Jadransko more|YAH-drahn-skoh MOH-reh|coast seaside
+Beach|Plaža|PLAH-zhah|coast seaside
+River|Rijeka|RYEH-kah|water
+Lake|Jezero|YEH-zeh-roh|water
+Waterfall|Slap|slahp|vodopad
+Mountain|Planina|plah-NEE-nah|hiking
+Castle|Dvorac|DVOH-rahts|palace
+Fortress|Tvrđava|TVR-jah-vah|fort
+City walls|Gradske zidine|GRAHD-skeh ZEE-dee-neh|ramparts
+Church|Crkva|TSR-kvah|cathedral
+Mosque|Džamija|JAH-mee-yah|building
+Museum|Muzej|MOO-zey|exhibit
+How much is admission?|Koliko košta ulaznica?|KOH-lee-koh KOHSH-tah oo-LAHZ-nee-tsah|ticket entry price entrance fee
+Is photography allowed?|Smije li se fotografirati?|SMYEH lee seh foh-toh-grah-FEE-rah-tee|photos camera pictures
+What’s the weather like today?|Kakvo je danas vrijeme?|KAHK-voh yeh DAH-nahs VRYEH-meh|forecast
+Will it rain tomorrow?|Hoće li sutra padati kiša?|HOH-cheh lee SOO-trah PAH-dah-tee KEE-shah|forecast rain
+Is there snow on the road?|Ima li snijega na cesti?|EE-mah lee SNYEH-gah nah TSEH-stee|winter driving weather
+It’s cold.|Hladno je.|HLAHD-noh yeh|weather
+It’s hot.|Vruće je.|VROO-cheh yeh|weather
+It’s raining.|Pada kiša.|PAH-dah KEE-shah|weather rain
+It’s snowing.|Pada snijeg.|PAH-dah snyehg|weather snow
+It’s windy.|Vjetrovito je.|vyeh-TROH-vee-toh yeh|weather wind
+Sun|Sunce|SOON-tseh|sunny weather
+Rain|Kiša|KEE-shah|weather
+Snow|Snijeg|snyehg|weather
+Ice|Led|lehd|weather
+Fog|Magla|MAH-glah|weather
+Strong wind|Jak vjetar|yahk VYEH-tahr|weather
+Umbrella|Kišobran|kee-SHOH-brahn|weather rain
+@words|Everyday words|Česte riječi
+Who?|Tko?|tkoh|ko
+What?|Što?|shtoh|šta
+Where?|Gdje?|gdyeh|gde đe
+When?|Kada?|KAH-dah|kad
+Why?|Zašto?|ZAH-shtoh|question
+How?|Kako?|KAH-koh|question
+How much?|Koliko?|KOH-lee-koh|how many price
+I|Ja|yah|me
+You (informal)|Ti|tee|singular
+You (formal or plural)|Vi|vee|polite
+We|Mi|mee|us
+They (mixed group)|Oni|OH-nee|them
+This|Ovo|OH-voh|here
+That|To|toh|there
+And|I|ee|plus
+Or|Ili|EE-lee|either
+With|Sa|sah|s
+Without|Bez|behz|no
+Good|Dobro|DOH-broh|fine
+Bad|Loše|LOH-sheh|poor
+Big|Veliko|VEH-lee-koh|large
+Small|Malo|MAH-loh|little
+Hot|Vruće|VROO-cheh|temperature
+Cold|Hladno|HLAHD-noh|temperature
+Warm|Toplo|TOH-ploh|temperature
+Beautiful|Lijepo|LYEH-poh|pretty
+Fast|Brzo|BR-zoh|quick
+Slow|Sporo|SPOH-roh|slowly
+Free of charge|Besplatno|behs-PLAHT-noh|no cost
+Available|Slobodno|sloh-BOHD-noh|free vacant
+Occupied|Zauzeto|zah-OO-zeh-toh|taken busy
+Red|Crveno|TSR-veh-noh|color colour
+Blue|Plavo|PLAH-voh|color colour
+Green|Zeleno|zeh-LEH-noh|color colour
+Yellow|Žuto|ZHOO-toh|color colour
+Black|Crno|TSR-noh|color colour
+White|Bijelo|BYEH-loh|color colour
+I’m hungry. (male)|Gladan sam.|GLAH-dahn sahm|food eat
+I’m hungry. (female)|Gladna sam.|GLAHD-nah sahm|food eat
+I’m thirsty. (male)|Žedan sam.|ZHEH-dahn sahm|drink water
+I’m thirsty. (female)|Žedna sam.|ZHEHD-nah sahm|drink water
+I’m tired. (male)|Umoran sam.|OO-moh-rahn sahm|sleep
+I’m tired. (female)|Umorna sam.|OO-mohr-nah sahm|sleep
+I love you.|Volim te.|VOH-leem teh|love
